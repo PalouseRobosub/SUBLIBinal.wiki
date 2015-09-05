@@ -30,7 +30,14 @@ Definition:
         boolean enabled; 
     }Timer_Config; 
 ```
-The Timer_Config structure accepts 5 different parameters.  
+The Timer_Config structure is made up of 5 different parameters and is used for defining characteristics of a timer. 
+
+Parameters:  
+* which_timer: the which_timer parameter describes which timer the structure is to be associated with.
+* frequency: The frequency parameter should specify the desired frequency that a timer should interrupt at
+* pbclk: the pbclk parameter contains the frequency of the peripheral bus clock. This is used to accurately determine timer frequency
+callback: The callback parameter is the function callback for the timer interrupt service routine. For more information, please refer to the [[Callback Information|Important-Library-Features#the-callback-function]]
+* enabled: This parameter specifies whether the timer should be enabled upon initialization. This can be either TRUE or FALSE
   
 _[[top|Timers]]_
   
