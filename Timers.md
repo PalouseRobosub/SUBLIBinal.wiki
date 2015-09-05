@@ -18,10 +18,11 @@ This page documentation on the use of Timer Functions within SUBLIBinal.
 Definition:
 ```C
     typedef struct TIMER_CONFIG {
-        Timer_Type which_timer; ///< The timer to configure
+        Timer_Type which_timer; 
         uint frequency;
         uint pbclk;
-        void (*callback); ///< The function to call when the timer is triggered
-        boolean enabled; ///< Tells if the timer is enabled
-    }Timer_Config; ///< Configuration struct for any timer
+        void (*callback); 
+        boolean enabled; 
+    }Timer_Config; 
 ```
+
