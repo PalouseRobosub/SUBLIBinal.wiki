@@ -9,6 +9,8 @@ This will ensure that all variables within the structure are initialized to 0. I
 
 The Callback function is used within almost every structure created by SUBLIBinal. The callback function is what drives interrupt driven designs. A callback function is simply a pointer to a function that will execute when an interrupt occurs. To supply a callback function, simply declare a function and hand a reference to it. Please see the following example:
 ```C
+#include "Sublibinal.h" //include the library header file
+
 void foo() {
     //implement functionality that will run when the timer interrupt occurs
 }
@@ -28,3 +30,4 @@ void main() {
         //Embedded system loop, implement what you would like in here!
     }
 }
+```
