@@ -1,5 +1,6 @@
 This document contains crucial information in the use of the library.
 
+## Structure Declaration
 When using the library, it is extremely important that structures are initialized to zero.
 When declaring structure variables, please use the following convention:
 ```C
@@ -7,6 +8,8 @@ Timer_Config timer_configuration = {0};
 ```
 This will ensure that all variables within the structure are initialized to 0. If structures are not initialized the zero, the library may work improperly. An example of this occurs if the callback function is not declared as NULL and does not point to an actual function. If this is the case, then the program will link to a function that does not exist and normal C execution will break as a result of a dangling reference.
 
+
+## The Callback Function
 The Callback function is used within almost every structure created by SUBLIBinal. The callback function is what drives interrupt driven designs. A callback function is simply a pointer to a function that will execute when an interrupt occurs. To supply a callback function, simply declare a function and hand a reference to it. Please see the following example:
 ```C
 #include "Sublibinal.h" //include the library header file
@@ -31,3 +34,6 @@ void main() {
     }
 }
 ```
+
+The callback function provides expandable functionality to the interrupt service routines. The code provided in the callback function will be executed whenever the interrupt is triggered. 
+_Please note: Callback functions must return void and accept no arguments._
