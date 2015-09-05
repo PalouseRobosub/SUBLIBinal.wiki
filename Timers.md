@@ -1,7 +1,5 @@
 This page documentation on the use of Timer Functions within SUBLIBinal.
 
-### Please Refer to the links below to the relevant information.
-
 ### [[Structures|Timers#structures]]:
 * [[Timer_Config|Timers#timer_config]]
   
@@ -32,8 +30,7 @@ Definition:
         boolean enabled; 
     }Timer_Config; 
 ```
-The Timer_Config structure accepts 5 different parameters. 
-  
+The Timer_Config structure accepts 5 different parameters.  
   
 _[[top|Timers]]_
   
@@ -77,16 +74,21 @@ _[[top|Timers]]_
 Prototype  
 `void initialize_Timer(Timer_Config config);`  
 
+Description:  
+This function will initialize a timer. The function will attempt to generate appropriate dividers and periods to acquire the provided frequency. If the function can not achieve the required frequency, it will set parameters to as close as it can to the defined frequency. That is, if a frequency is supplied that is beyond the capabilities of the timer, it will be set for the maximum divider and the maximum period.  
+
 Parameters:  
 * config: config is a Timer_Config structure that has been filled out with all relevant parameters. All parameters should be filled out with the exception of the callback function, which is optional.
 
-  
   
 _[[top|Timers]]_
   
 ### disable_Timer
 Prototype  
 `void disable_Timer(Timer_Config config);`  
+
+Description:  
+This function will disable a timer and its associated interrupts. The current TIMER value is not reset.
 
 Parameters:  
 * config: config is a Timer_Config structure that has been filled out. The only parameter that must strictly be filled out for this function is the which_timer parameter so that the function can properly disable the correct timer.
@@ -99,6 +101,9 @@ _[[top|Timers]]_
 Prototype  
 `void enable_Timer(Timer_Config config);`  
 
+Description:  
+This function will enable a timer and its associated interrupt. The interrupt is only activated if the callback function parameter is not NULL.
+
 Parameters:  
 * config: config is a Timer_Config structure that has been filled out. The only parameter that must strictly be filled out for this function is the which_timer parameter so that the function can properly disable the correct timer.
 
@@ -110,9 +115,12 @@ _[[top|Timers]]_
 Prototype  
 `void update_period_Timer(Timer_Config config, int period);`
 
+Description:  
+This function updates the period of a timer. This function will only touch the period register of a timer and will not change the divider or the enable of the timer. This function will also reset the current value in the timer register to avoid problems associated with timer overflow.
+
 Parameters:  
-* config:
-* period:
+* config: config is a Timer_Config structure that has been filled out. The only parameter that must strictly be filled out for this function is the which_timer parameter so that the function can properly disable the correct timer.
+* period: The period parameter should be an integer that you would like the timer period to be set to.
 
   
   
@@ -122,8 +130,11 @@ _[[top|Timers]]_
 Prototype  
 `void update_frequency_Timer(Timer_Config config, float frequency);`  
 
+Description:  
+This function will manually update the frequency of the supplied timer. Both the divider and the period of the timer will be changed. The calculation that update_frequency_Timer completes to determine divider and period is identical to that used by the initialize_Timer function, and behavior will be identical. The TIMER value will also be reset to 0 to avoid issues associated with timer overflow.
+
 Parameters:
-* config:
+* config: config is a Timer_Config structure that has been filled out. The only parameter that must strictly be filled out for this function is the which_timer parameter so that the function can properly disable the correct timer.
 * frequency:
 
   
@@ -133,10 +144,13 @@ _[[top|Timers]]_
   
 ## update_divider_Timer
 Prototype:  
-`void update+divider_Timer(Timer_Config config, Clock_Divider div);`
+`void update_divider_Timer(Timer_Config config, Clock_Divider div);`
+
+Description:  
+The update_divider_Timer function will simply update the timer divider associated with the configuration parameter. This function will not modify the period register or the current TIMER value.
 
 Parameters:  
-* config:
+* config: config is a Timer_Config structure that has been filled out. The only parameter that must strictly be filled out for this function is the which_timer parameter so that the function can properly disable the correct timer.
 * div:
 
 
