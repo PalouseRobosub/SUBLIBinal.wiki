@@ -10,7 +10,10 @@ To view a more conceptual understanding of the ADC peripheral library implementa
 
 ### ADC Design
 * [[Design|ADC-Design]]
+
 To view examples of the ADC implemented with the SUBLIBinal library, please refer to the [[ADC Example|ADC-Example]] code.
+
+---
 
 ## What is an ADC
 An ADC is an analog to digital converter. It is used to read the voltage on a pin of a microcontroller and then convert that value into some digital representation. For example, say we provide 2.5V on a 5V microcontroller. After ADC conversion, we will be given the value of roughly 124 (as the ADC gives us a value between 0-255, with 255=5V). ADCs are useful for measuring the voltage of an analog response system as digital systems cannot comprehend ranges of voltages. It is important to know that an ADC cannot convert a value from an analog value to a digital value immediately, which is why it is implemented as an interrupt driven design. The ADC can continue processing while other code is run on the main program of the microcontroller.
