@@ -2,9 +2,9 @@
 This page contains information describing the use and parameters of all the structures associated with the ADC functionality implemented within SUBLIBinal. Please select the appropriate structure from the list below to be redirected to documentation.
 
 ### Structures:
-* [[ADC_Data|ADC-Structures#adc-data]]
-* [[ADC_Node|ADC-Structures#adc-node]]
-* [[ADC_Config|ADC-Structures#adc-config]]
+* [[ADC_Data|ADC-Structures#adc_data]]
+* [[ADC_Node|ADC-Structures#adc_node]]
+* [[ADC_Config|ADC-Structures#adc_config]]
 
 ---
 
