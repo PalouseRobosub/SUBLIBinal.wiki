@@ -39,4 +39,4 @@ void main() {
 
 The callback function provides expandable functionality to the interrupt service routines. The code provided in the callback function will be executed whenever the interrupt is triggered. 
 
-_Please note: Callback functions must return void and accept no arguments._
+_Please note: Callback functions must return void and accept no arguments, except for the ADC and I2C Node callback functions. These two exceptions accept a single ADC_Node or I2C_Node respectively._
