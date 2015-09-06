@@ -1,10 +1,12 @@
 # Timer Enumerations
-This page contains information about the enumerations used within the Timer peripheral library.  
+This page contains information about the enumerations used within the Timer peripheral library. 
 Please click on the enumeration that you would like to read about.
 
 ### Enumerations
 * [[Timer_Type|Timer-Enumerations#timer_type]]
 * [[Clock_Divider|Timer-Enumerations#clock_divider]]
+
+---  
 
 ### Timer_Type
 ```C
