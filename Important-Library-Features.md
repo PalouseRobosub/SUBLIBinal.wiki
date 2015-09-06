@@ -1,4 +1,6 @@
-This document contains crucial information in the use of the library.
+
+* [[Structure Definitions|Important-Library-Features#structure-declaration]]
+* [[Callback Functions|Important-Library-Features#the-callback-function]]   
 
 ## Structure Declaration
 When using the library, it is extremely important that structures are initialized to zero.
