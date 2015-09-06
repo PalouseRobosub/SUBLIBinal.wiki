@@ -9,6 +9,7 @@
 ---
 
 ###[[Analog-Digital Converter|Analog-to-Digital-Converter]]
+* [[Design|ADC-Design]]
 * [[Enumerations|ADC-Enumerations]]
 * [[Structures|ADC-Structures]]
 * [[Functions|ADC-Functions]]
