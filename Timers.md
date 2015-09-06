@@ -1,8 +1,8 @@
 #Timers
 This page contains information about the implementation of timers using the SUBLIBinal Timers peripheral library. Timers can be easily implemented by filling out the `Timer_Config` structure and then calling the `initialize_Timer` function. There are three different parts to known about timers, including the functions involved, the structures used for creation, and the enumerations used within the structures. Please use the following links to read more about the different parts of timer functionality.
 ### Timer Implementation:
-* [[Structures|Timer-Structures]]
 * [[Enumerations|Timer-Enumerations]]
+* [[Structures|Timer-Structures]]
 * [[Functions|Timer-Functions]]
 
 ### What are timers?
