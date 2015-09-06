@@ -7,8 +7,8 @@
 ---
 
 ### [[Timers|Timers]]
-* [[Structures|Timer-Structures]]
 * [[Enumerations|Timer-Enumerations]]
+* [[Structures|Timer-Structures]]
 * [[Functions|Timer-Functions]]
 
 ---
