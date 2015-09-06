@@ -3,8 +3,8 @@ This page contains information about the functions used within the timer periphe
 
 ### Timer Functions:
 * [[initialize_Timer|Timer-Functions#initialize_timer]]
-* [[enable_Timer|Timer-Functions#enable_timer]]
 * [[disable_Timer|Timer-Functions#disable_timer]]
+* [[enable_Timer|Timer-Functions#enable_timer]]
 * [[update_period_Timer|Timer-Functions#update_period_timer]]
 * [[update_frequency_Timer|Timer-Functions#update_frequency_timer]]
 * [[update_divider_Timer|Timer-Functions#update_divider_timer]]   
