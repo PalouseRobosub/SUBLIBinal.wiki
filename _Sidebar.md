@@ -3,6 +3,7 @@
 # [[Important Features|Important-Library-Features]]
 * [[Structure Definitions|Important-Library-Features#structure-declaration]]
 * [[Callback Functions|Important-Library-Features#the-callback-function]]   
+
 ---
 # [[Timers|Timers]]
 ### [[Structures|Timers#structures]]:
@@ -21,4 +22,5 @@
 * [[update_period_Timer|Timers#update_period_timer]]
 * [[update_frequency_Timer|Timers#update_frequency_timer]]
 * [[update_divider_Timer|Timers#update_divider_timer]]   
+
   ---
