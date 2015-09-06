@@ -14,6 +14,7 @@ This page contains information about data types used throughout the SUBLIBinal p
 This data type is simply an unsigned integer. An unsigned integer is 32 bits in length.
 
 [[top|SUBLIBinal-Definitions]]  
+
 ---  
 
 ### uint16
@@ -22,6 +23,7 @@ This data type is simply an unsigned integer. An unsigned integer is 32 bits in 
 This data type is an unsigned, half-sized integer. This is 16 bits in length
 
 [[top|SUBLIBinal-Definitions]]  
+
 ---  
 
   
@@ -32,6 +34,7 @@ This data type is an unsigned, half-sized integer. This is 16 bits in length
 The uint8 data type is one of the most often used within the library. This data type is generically used to symbolize a byte of data. It is an unsigned character that is 8 bits in size.
 
 [[top|SUBLIBinal-Definitions]]  
+
 ---  
 
   
