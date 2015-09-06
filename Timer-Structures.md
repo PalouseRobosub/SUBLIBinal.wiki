@@ -1,4 +1,4 @@
-# Structures
+# Timer Structures
 This page contains information about the structures used when working with microcontroller timers.
 Please use the list to navigate to the structure you would like to read about
 ### Structures:
