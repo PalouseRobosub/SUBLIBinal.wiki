@@ -1,5 +1,5 @@
 # SUBLIBinal Definitions
-This page contains information about data types used throughout the SUBLIBinal peripheral libraries. Please refer to the following list to read more about each individual data type declaration.
+This page contains information about data types used throughout the SUBLIBinal peripheral library. Please refer to the following list to read more about each individual data type declaration.
 ### Definitions:
 * [[uint|SUBLIBinal-Definitions#uint]]
 * [[uint16|SUBLIBinal-Definitions#uint16]]
