@@ -12,6 +12,6 @@ To view examples of the Packetizer being implemented with the SUBLIBinal library
 
 
 ### What is the Packetizer?
-The packetizer is a higher level communication scheme implemented within SUBLIBinal. The packetizer functions be sending two extra pieces of information along with data. These two pieces of information are a control byte and a size byte. The control byte is a way of informing the other computer that this is the beginning of a packet. The size byte tells the other computer how much data will be following it in the packet. This scheme allows for the verification of data and the correct retreival of data over an asynchronous protocol. Currently, the packetizer is only implemented for sending and receiving with UART.
+The packetizer is a higher level communication scheme implemented within SUBLIBinal. The packetizer functions by sending two extra pieces of information along with the data. These two pieces of information are a control byte and a size byte. The control byte is a way of informing the recipient that this is the beginning of a packet. The size byte tells the recipient how much data will be following it in the packet. This scheme allows for the verification of data and the correct retrieval of data over an asynchronous protocol. Currently, the packetizer is only implemented for sending and receiving with UART.
 
 _Note: Future development aims to bring the packetizer to both I2C and SPI._
