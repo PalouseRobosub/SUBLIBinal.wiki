@@ -2,9 +2,9 @@
 This page contains information about the enumerations used within I2C functions. Please select the enumeration from the list below to be redirected to the appropriate documentation.
 
 ### Enumerations:
-* [[I2C_MODE|I2C-Enumerations#I2C_MODE]]
-* [[I2C_Channel|I2C-Enumerations#I2C_Channel]]
-* [[I2C_STATE|I2C-Enumerations#I2C_STATE]]
+* [[I2C_MODE|I2C-Enumerations#i2c_mode]]
+* [[I2C_Channel|I2C-Enumerations#i2c_channel]]
+* [[I2C_STATE|I2C-Enumerations#i2c_state]]
 
 ---
 
