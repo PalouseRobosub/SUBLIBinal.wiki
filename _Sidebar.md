@@ -6,12 +6,12 @@
 
 ---
 ## [[Timers|Timers]]
-##### [[Structures|Timers#structures]]
+* [[Structures|Timers#structures]]
   
   
-##### [[Enumerations|Timers#enumerations]]
+* [[Enumerations|Timers#enumerations]]
   
   
-##### [[Functions|Timers#functions]]
+* [[Functions|Timers#functions]]
 
 ---
