@@ -13,7 +13,7 @@ This page contains information about data types used throughout the SUBLIBinal p
 `typedef unsigned int uint;`
 This data type is simply an unsigned integer. An unsigned integer is 32 bits in length.
 
-[[top|SUBLIBinal-Definitions]]  
+_[[top|SUBLIBinal-Definitions]]_  
 
 ---  
 
