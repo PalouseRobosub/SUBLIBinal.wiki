@@ -5,7 +5,7 @@ This page contains information about the implementation of timers using the SUBL
 * [[Structures|Timer-Structures]]
 * [[Functions|Timer-Functions]]
 
-To view code examples of the implementation of a timer, please refer to the [[Code Examples|Code-Examples]] page.  
+To view code examples of the implementation of a timer, please refer to the [[Code Examples|Timer-Example]] page.  
 
 
 ### What are timers?
