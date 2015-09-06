@@ -1,8 +1,8 @@
 # SUBLIBinal Enumerations
 This page contains information about SUBLIBinal library-wide enumerations. These enumerations are used throughout the other peripheral libraries. Please refer to the following list to read more about different enumerations.
 ### Enumerations:
-* [[|SUBLIBinal-Enumerations#error]]
-* [[|SUBLIBinal-Enumerations#pin]]
+* [[Error|SUBLIBinal-Enumerations#error]]
+* [[Pin|SUBLIBinal-Enumerations#pin]]
 
 ### Error
 ```C
