@@ -6,16 +6,16 @@
 
 ---
 ## [[Timers|Timers]]
-#### [[Structures|Timers#structures]]:
+##### [[Structures|Timers#structures]]:
 * [[Timer_Config|Timers#timer_config]]
   
   
-#### [[Enumerations|Timers#enumerations]]:
+##### [[Enumerations|Timers#enumerations]]:
 * [[Timer_Type|Timers#timer_type]]
 * [[Clock_Divider|Timers#clock_divider]]
   
   
-#### [[Functions|Timers#functions]] available:
+##### [[Functions|Timers#functions]] available:
 * [[initialize_Timer|Timers#initialize_timer]]
 * [[enable_Timer|Timers#enable_timer]]
 * [[disable_Timer|Timers#diable_timer]]
