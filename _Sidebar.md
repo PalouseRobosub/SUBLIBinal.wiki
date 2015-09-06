@@ -1,5 +1,8 @@
+#Important Features
+### [[Structure Definitions|Important-Library-Features#structure-declaration]]
+### [[Callback Functions|Important-Library-Features#the-callback-function]]
 
-#Timers
+# [[Timers|Timers]]
 ### [[Structures|Timers#structures]]:
 * [[Timer_Config|Timers#timer_config]]
   
