@@ -59,7 +59,7 @@ The timer type parameter is simply used to determine which timer in the microcon
   
   
 _[[top|Timers]]_
-  
+  ---
 ### Clock_Divider
 ```C
 typedef enum {
@@ -92,7 +92,7 @@ This function will initialize a timer. The function will attempt to generate app
 
   
 _[[top|Timers]]_
-  
+  ---
 ### disable_Timer
 **Prototype**  
 `void disable_Timer(Timer_Config config);`  
@@ -106,7 +106,7 @@ This function will disable a timer and its associated interrupts. The current TI
   
   
 _[[top|Timers]]_
-  
+  ---
 ### enable_Timer
 **Prototype**  
 `void enable_Timer(Timer_Config config);`  
@@ -120,7 +120,7 @@ This function will enable a timer and its associated interrupt. The interrupt is
   
   
 _[[top|Timers]]_
-  
+  ---
 ### update_period_Timer
 **Prototype**  
 `void update_period_Timer(Timer_Config config, int period);`
@@ -135,7 +135,7 @@ This function updates the period of a timer. This function will only touch the p
   
   
 _[[top|Timers]]_
-  
+  ---
 ### update_frequency_Timer
 **Prototype**  
 `void update_frequency_Timer(Timer_Config config, float frequency);`  
@@ -150,7 +150,7 @@ This function will manually update the frequency of the supplied timer. Both the
   
   
 _[[top|Timers]]_
-
+---
   
 ### update_divider_Timer
 **Prototype**:  
