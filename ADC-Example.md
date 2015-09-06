@@ -147,7 +147,7 @@ void timer_callback(void)
 	read_ADC(node); //Conduct a read of this different ADC node
 }
 ```
-In this function, we are specifying that the first read will have an ID=1, will be read on channel 0, and will invoke the `adc_callback` function when completed. We then place this node on the work buffer by calling the `read_ADC(node);` line. This function also exemplifies that we may freely modify the node after placing it in the buffer without causing the ADC to malfunction. We then create another read with an ID=2, using channel 1, that also utilizes the `adc_callback` function. We then enqueue this node for a read as well and return to normal program execution.
+In this function, we are specifying that the first read will have an ID=1, will be read from channel 0, and will invoke the `adc_callback` function when completed. We then place this node in the work buffer by calling the `read_ADC(node);` line. This function also exemplifies that we may freely modify the node after placing it in the buffer without causing the ADC to malfunction. We then create another read with an ID=2, using channel 1, that also utilizes the `adc_callback` function. We then enqueue this node for a read as well and return to normal program execution.
 
 The final crucial portion of the ADC example occurs within the `adc_callback` function.
 ```C
