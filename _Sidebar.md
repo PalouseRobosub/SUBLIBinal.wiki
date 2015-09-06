@@ -5,9 +5,9 @@
 ---
 
 ### [[Timers|Timers]]
-* [[Structures|Timers#structures]]
-* [[Enumerations|Timers#enumerations]]
-* [[Functions|Timers#functions]]
+* [[Structures|Timer-Structures]]
+* [[Enumerations|Timer-Enumerations]]
+* [[Functions|Timer-Functions]]
 
 ---
 
