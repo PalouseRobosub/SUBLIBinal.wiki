@@ -3,6 +3,8 @@ This page contains information about the structures used within the UART configu
 
 ### Structures
 * [[I2C_Data|I2C-Structures#i2c_data]]
+* [[I2C_Node|I2C-Structures#i2c_node]]
+* [[I2C_Config|I2C-Structures#i2c_config]]
 
 
 ---
