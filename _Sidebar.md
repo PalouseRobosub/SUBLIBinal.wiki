@@ -23,4 +23,4 @@
 * [[update_frequency_Timer|Timers#update_frequency_timer]]
 * [[update_divider_Timer|Timers#update_divider_timer]]   
 
-  ---
+---
