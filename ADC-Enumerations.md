@@ -2,7 +2,7 @@
 This page contains information about the enumerations used within ADC functions. Please select the enumeration from the list below to be redirected to the appropriate documentation.
 
 ### Enumerations:
-* [[ADC_Channel|ADC_Enumerations#adc_channel]]
+* [[ADC_Channel|ADC-Enumerations#adc_channel]]
 
 ---
 
