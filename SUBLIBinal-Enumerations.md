@@ -18,6 +18,11 @@ typedef enum {
 ```
 The `Error` enumeration is used to signify any errors encountered within the library. A return of an error signifies disrupted library functionality. 
 
+_[[top|SUBLIBinal-Enumerations]]_
+
+---
+
+
 ## Pin
 ```C
 typedef enum {
@@ -44,3 +49,5 @@ typedef enum {
 }Pin;
 ```
 The `Pin` enumeration is used for peripheral pin select. This will specify which pin an internal peripheral library to use for output on the physical microcontroller. Please be advised, one pin should not be assigned to the different functions. To see what pins are available for which functions, please refer to the PIC32MX250F128B microcontroller Documentation on [IO Ports](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) (Page 9-12).
+
+_[[top|SUBLIBinal-Enumerations]]_
