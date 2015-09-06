@@ -1,5 +1,5 @@
-
-# Structures
+#Timers
+## Structures
 * [[Timer_Config|Timers#timer_config]]
 
 ### Timer_Config
@@ -25,7 +25,7 @@ The `Timer_Config` structure is made up of 5 different parameters and is used fo
   
 _[[top|Timers]]_
   
-# Enumerations
+## Enumerations
 * [[Timer_Type|Timers#timer_type]]
 * [[Clock_Divider|Timers#clock_divider]]
 
@@ -63,7 +63,7 @@ The `Clock_Divider` enumeration is a specification of clock dividers to use. Thi
   
 _[[top|Timers]]_
   
-# Functions
+## Functions
 * [[initialize_Timer|Timers#initialize_timer]]
 * [[enable_Timer|Timers#enable_timer]]
 * [[disable_Timer|Timers#diable_timer]]
