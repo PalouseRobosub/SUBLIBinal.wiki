@@ -8,6 +8,49 @@
 
 ---
 
+###[[Analog-Digital Converter|Analog-to-Digital-Converter]]
+* [[Enumerations|ADC-Enumerations]]
+* [[Structures|ADC-Structures]]
+* [[Functions|ADC-Functions]]
+
+---
+
+### [[External Interrupts|External-Interrupts]]
+* [[Enumerations|Ext-Int-Enumerations]]
+* [[Structures|Ext-Int-Structures]]
+* [[Functions|Ext-Int-Functions]]
+
+---
+
+
+###[[I2C (Two-Wire Interface)|I2C]]
+* [[Enumerations|I2C-Enumerations]]
+* [[Structures|I2C-Structures]]
+* [[Functions|I2C-Functions]]
+
+---
+
+###[[Packetizer|Packetizer]]
+* [[Enumerations|Packetizer-Enumerations]]
+* [[Structures|Packetizer-Structures]]
+* [[Functions|Packetizer-Functions]]
+
+---
+
+###[[PWM|PWM]]
+* [[Enumerations|PWM-Enumerations]]
+* [[Structures|PWM-Structures]]
+* [[Functions|PWM-Functions]]
+
+---
+
+###[[SPI (Serial Peripheral Interface)|SPI]]
+* [[Enumerations|SPI-Enumerations]]
+* [[Structures|SPI-Structures]]
+* [[Functions|SPI-Functions]]
+
+---
+
 ### [[Timers|Timers]]
 * [[Enumerations|Timer-Enumerations]]
 * [[Structures|Timer-Structures]]
@@ -15,10 +58,21 @@
 
 ---
 
+###[[UART|UART]]
+* [[Enumerations|UART-Enumerations]]
+* [[Structures|UART-Structures]]
+* [[Functions|UART-Functions]]
 
-
+---
 ### [[Code Examples|Code-Examples]]
+* [[ADC|ADC-Example]]
+* [[External Interrupt|Ext-Int-Example]]
+* [[I2C|I2C-Example]]
+* [[Packetizer|Packetizer-Example]]
+* [[PWM|PWM-Example]]
+* [[SPI|SPI-Example]]
 * [[Timer|Timer-Example]]
+* [[UART|UART-Example]]
 
 ---  
 
