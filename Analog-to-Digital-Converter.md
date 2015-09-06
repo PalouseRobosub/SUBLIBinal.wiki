@@ -6,6 +6,10 @@ SUBLIBinal offers an ADC peripheral library to simplify implementation of ADC fu
 * [[Structures|ADC-Structures]]
 * [[Functions|ADC-Functions]]
 
+To view a more conceptual understanding of the ADC peripheral library implementation within SUBLIBinal, please refer to the design documentation.
+
+### ADC Design
+* [[Design|ADC-Design]]
 To view examples of the ADC implemented with the SUBLIBinal library, please refer to the [[ADC Example|ADC-Example]] code.
 
 ## What is an ADC
