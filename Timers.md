@@ -33,7 +33,7 @@ This page documentation on the use of Timer Functions within SUBLIBinal.
         boolean enabled; 
     }Timer_Config; 
 ```
-The Timer_Config structure is made up of 5 different parameters and is used for defining the characteristics of a timer. 
+The `Timer_Config` structure is made up of 5 different parameters and is used for defining the characteristics of a timer. 
 
 **Parameters:** 
 * _which_timer_:  The `which_timer` parameter describes which timer the structure is to be associated with.
