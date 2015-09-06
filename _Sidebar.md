@@ -7,11 +7,7 @@
 ---
 ## [[Timers|Timers]]
 * [[Structures|Timers#structures]]
-  
-  
 * [[Enumerations|Timers#enumerations]]
-  
-  
 * [[Functions|Timers#functions]]
 
 ---
