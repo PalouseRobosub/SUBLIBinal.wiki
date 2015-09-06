@@ -2,12 +2,12 @@
 This page contains information about the functions used within the timer peripheral library of SUBLIBinal. Please use the following list to read more about individual timer functions available.
 
 ### Timer Functions:
-* [[initialize_Timer|Timers#initialize_timer]]
-* [[enable_Timer|Timers#enable_timer]]
-* [[disable_Timer|Timers#diable_timer]]
-* [[update_period_Timer|Timers#update_period_timer]]
-* [[update_frequency_Timer|Timers#update_frequency_timer]]
-* [[update_divider_Timer|Timers#update_divider_timer]]   
+* [[initialize_Timer|Timer-Functions#initialize_timer]]
+* [[enable_Timer|Timer-Functions#enable_timer]]
+* [[disable_Timer|Timer-Functions#diable_timer]]
+* [[update_period_Timer|Timer-Functions#update_period_timer]]
+* [[update_frequency_Timer|Timer-Functions#update_frequency_timer]]
+* [[update_divider_Timer|Timer-Functions#update_divider_timer]]   
 
 ---   
 
