@@ -22,7 +22,7 @@ This data type is simply an unsigned integer. An unsigned integer is 32 bits in 
 `typedef unsigned short int uint16;`
 This data type is an unsigned, half-sized integer. This is 16 bits in length
 
-[[top|SUBLIBinal-Definitions]]  
+_[[top|SUBLIBinal-Definitions]]_  
 
 ---  
 
@@ -33,7 +33,7 @@ This data type is an unsigned, half-sized integer. This is 16 bits in length
 `typedef unsigned char uint8`
 The uint8 data type is one of the most often used within the library. This data type is generically used to symbolize a byte of data. It is an unsigned character that is 8 bits in size.
 
-[[top|SUBLIBinal-Definitions]]  
+_[[top|SUBLIBinal-Definitions]]_  
 
 ---  
 
@@ -44,6 +44,6 @@ The uint8 data type is one of the most often used within the library. This data 
 `typedef char sint8;`
 This datatype is used to signify a signed byte of data. It is 8 bits long.
 
-[[top|SUBLIBinal-Definitions]]  
+_[[top|SUBLIBinal-Definitions]]_  
   
   
