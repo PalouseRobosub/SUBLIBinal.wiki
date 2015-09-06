@@ -42,7 +42,7 @@ void timer_callback(void)
 
 }
 ```
-This example demonstrates how to configure and initialize a timer. There are a number of key steps to note. When the program initializes the `Timer_Config` structure, it initializes the entire structure to 0 by calling 'Timer_Config timer_config = {0};'. This ensures that parameters are always nonzero if explicitly set. The next portion of code fills out the configuration for the structure. The frequency is set to 1000, which means the timer interrupt will occur 1000 times per second, or 1 KHz. A callback function is also supplied for the `timer_callback()` function. That means every time an interrupt occurs, this function will be executed.  
+This example demonstrates how to configure and initialize a timer. There are a number of key steps to note. When the program initializes the `Timer_Config` structure, it initializes the entire structure to 0 by calling `Timer_Config timer_config = {0};`. This ensures that parameters are always nonzero if explicitly set. The next portion of code fills out the configuration for the structure. The frequency is set to 1000, which means the timer interrupt will occur 1000 times per second, or 1 KHz. A callback function is also supplied for the `timer_callback()` function. That means every time an interrupt occurs, this function will be executed.  
 The end result of this program is the toggling of pin PB0 1000 times per second.
 
 _[[top|Timer-Example]]_
