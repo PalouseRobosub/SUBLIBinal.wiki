@@ -1,9 +1,15 @@
 # [[SUBLIBinal|Home|]]
 
-## [[Important Features|Important-Library-Features]]
+### [[Important Features|Important-Library-Features]]
 
-## [[Timers|Timers]]
+---
+
+### [[Timers|Timers]]
 * [[Structures|Timers#structures]]
 * [[Enumerations|Timers#enumerations]]
 * [[Functions|Timers#functions]]
+
+---
+
+
 
