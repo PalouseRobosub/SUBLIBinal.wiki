@@ -3,8 +3,8 @@ This page contains information abut the External Interrupts peripheral library. 
 
 ### External Interrupts Implementation
 * [[Enumerations|Ext-Int-Enumerations]]
-* [[Enumerations|Ext-Int-Structures]]
-* [[Enumerations|Ext-Int-Functions]]  
+* [[Structures|Ext-Int-Structures]]
+* [[Functions|Ext-Int-Functions]]  
 
 To view code examples of an external interrupt implementation, please see the [[External Interrupt Example|Ext-Int-Example]].
 
