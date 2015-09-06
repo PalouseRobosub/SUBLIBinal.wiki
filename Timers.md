@@ -150,7 +150,7 @@ This function will manually update the frequency of the supplied timer. Both the
   
   
 _[[top|Timers]]_
----
+ ---
   
 ### update_divider_Timer
 **Prototype**:  
