@@ -1,5 +1,7 @@
 
 # Structures
+* [[Timer_Config|Timers#timer_config]]
+
 ### Timer_Config
 
 **Definition:**
@@ -24,6 +26,9 @@ The `Timer_Config` structure is made up of 5 different parameters and is used fo
 _[[top|Timers]]_
   
 # Enumerations
+* [[Timer_Type|Timers#timer_type]]
+* [[Clock_Divider|Timers#clock_divider]]
+
 ### Timer_Type
 ```C
 typedef enum {
@@ -59,6 +64,13 @@ The `Clock_Divider` enumeration is a specification of clock dividers to use. Thi
 _[[top|Timers]]_
   
 # Functions
+* [[initialize_Timer|Timers#initialize_timer]]
+* [[enable_Timer|Timers#enable_timer]]
+* [[disable_Timer|Timers#diable_timer]]
+* [[update_period_Timer|Timers#update_period_timer]]
+* [[update_frequency_Timer|Timers#update_frequency_timer]]
+* [[update_divider_Timer|Timers#update_divider_timer]]   
+
 ### initialize_Timer
 **Prototype**  
 `void initialize_Timer(Timer_Config config);`  
