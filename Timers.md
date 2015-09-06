@@ -152,7 +152,7 @@ This function will manually update the frequency of the supplied timer. Both the
 _[[top|Timers]]_
 
   
-## update_divider_Timer
+### update_divider_Timer
 **Prototype**:  
 `void update_divider_Timer(Timer_Config config, Clock_Divider div);`
 
