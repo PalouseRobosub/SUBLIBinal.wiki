@@ -4,6 +4,8 @@ This page contains information about SUBLIBinal library-wide enumerations. These
 * [[Error|SUBLIBinal-Enumerations#error]]
 * [[Pin|SUBLIBinal-Enumerations#pin]]
 
+---  
+
 ### Error
 ```C
 typedef enum {
