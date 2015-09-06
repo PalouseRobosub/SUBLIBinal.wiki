@@ -57,6 +57,14 @@ The `UART_Config` structure is used for UART configuration. This structure shoul
 **Parameters**  
 * _speed_: This is the desired baud rate that the user would like the UART to run at.
 * _pb_clk_: This parameter is a speed that the peripheral bus clock is running at. This is used to properly set the UART baud rate.
-
+* _which_uart_: This specifies which UART channel should be configured.
+* _rx_buffer_ptr_: This should be a pointer to an array of memory for use by the RX buffer of the UART.
+* _rx_buffer_size_: This is a size (in bytes) of the data pointed to by `rx_buffer_ptr`.
+* tx_buffer_ptr_: This is a pointer to an array of memory for use by the TX buffer of the UART. This buffer should be different than the RX buffer, as the memory must be distinctly different.
+* _tx_buffer_size_: This parameter specifies (in bytes) the size of the data pointed to by `tx_buffer_ptr`.
+* _rx_callback_: This is a callback function that will occur whenever a receive is completed on the UART channel. Please refer to the [[callback documentation|Important-Library-Features#the-callback-function]] for more information. 
+* _tx_callback_: This is a callback function that will occur whenever a transmission on the UART occurs. Please refer to the [[callback documentation|Important-Library-Features#the-callback-function]] for more information. 
+* _tx_en_: This parameter specifies whether the transmission functionality of the UART should be enabled or not.
+* _rx_en_: This parameter specifies whether the receive functionality of the UART should be enabled or not
 
 _[[top|UART-Structures]]_
