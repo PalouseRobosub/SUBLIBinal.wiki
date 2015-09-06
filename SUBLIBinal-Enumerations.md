@@ -1,5 +1,5 @@
 # SUBLIBinal Enumerations
-This page contains information about SUBLIBinal library-wide enumerations. These enumerations are used throughout the other peripheral libraries. Please refer to the following list to read more about different enumerations.
+This page contains information about global SUBLIBinal enumerations. These enumerations are used throughout the other peripheral libraries. Please refer to the following list to read more about different enumerations.
 ### Enumerations:
 * [[Error|SUBLIBinal-Enumerations#error]]
 * [[Pin|SUBLIBinal-Enumerations#pin]]
@@ -48,6 +48,6 @@ typedef enum {
     Pin_RPB15
 }Pin;
 ```
-The `Pin` enumeration is used for peripheral pin select. This will specify which pin an internal peripheral library to use for output on the physical microcontroller. Please be advised, one pin should not be assigned to the different functions. To see what pins are available for which functions, please refer to the PIC32MX250F128B microcontroller Documentation on [IO Ports](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) (Page 9-12).
+The `Pin` enumeration is used for peripheral pin select. This will specify which pin the internal peripheral library should use for output on the physical microcontroller. Please be advised, one pin should not be assigned to multiple functions. To see what pins are available for which functions, please refer to the PIC32MX250F128B microcontroller Documentation on [IO Ports](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) (Page 9-12).
 
 _[[top|SUBLIBinal-Enumerations]]_
