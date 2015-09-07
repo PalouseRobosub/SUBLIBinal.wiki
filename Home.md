@@ -1,5 +1,12 @@
 # Welcome to the SUBLIBinal Wiki!
-The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library.
+The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library. If this is your first time using SUBLIBinal, please see the [[getting started guide|#Library-Use]].
+
+### SUBLIBinal FAQ
+* [[What is SUBLIBinal?|Home#what-is-sublibinal]]
+* [[What does SUBLIBinal offer?|Home#what-does-sublibinal-offer]]
+* [[How can I utilize SUBLIBinal?|Home#how-can-i-utilize-sublibinal]]
+* [[Will additional functionality be implemented in the future?|Home#will-additional-functionality-be-implemented-in-the-future]]
+* [[I'm interested in how SUBLIBinal functions on a lower level|Home#im-interested-in-how-sublibinal-functions-on-a-lower-level]]
 
 ## What is **SUBLIBinal**? 
 SUBLIBinal is an interrupt driven microcontroller library designed for the PIC32MX250F128B. The library was developed by [Palouse Robosub Club](http://robosub.eecs.wsu.edu/) for microcontroller board bring up. The library provides easy to use structures based in the C programming language to quickly and simply implement peripheral features of the microcontroller, while also providing the end user the full functionality of an interrupt driven design.  
