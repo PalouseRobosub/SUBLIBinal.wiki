@@ -2,6 +2,7 @@
 The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library. If this is your first time using SUBLIBinal, please see the [[getting started guide|SUBLIBinal-Use]].
 
 ### Table of Contents
+* [[What is SUBLIBinal?| Home#what-is-sublibinal]]
 * [[Supported Peripherals|Home#supported-peripherals]]
 * [[Higher Level Abstractions|Home#higher-level-abstractions]]
 * [[FAQ|Home#sublibinal-faq]]
