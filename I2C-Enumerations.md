@@ -2,13 +2,13 @@
 This page contains information about the enumerations used within I2C functions. Please select the enumeration from the list below to be redirected to the appropriate documentation.
 
 ### Enumerations:
-* [[I2C_MODE|I2C-Enumerations#i2c_mode]]
+* [[I2C_Mode|I2C-Enumerations#i2c_mode]]
 * [[I2C_Channel|I2C-Enumerations#i2c_channel]]
-* [[I2C_STATE|I2C-Enumerations#i2c_state]]
+* [[I2C_State|I2C-Enumerations#i2c_state]]
 
 ---
 
-### I2C_MODE
+### I2C_Mode
 **Definition**
 
 ```C
@@ -42,7 +42,7 @@ _[[top|I2C-Enumerations]]_
 
 ---
 
-### I2C_STATE
+### I2C_State
 
 This enumeration is used internally by the library for the state machine that the ISR uses. Users should not interact with this. For more info, see the technical documentation.
 
