@@ -24,7 +24,7 @@ The `PWM_Config` structure is used for configuring a PWM channel for use.
 
 **Parameters**  
 * _dutyCycle_: this should be a value between 0 and 1 and specifies the duty cycle of the PWM waveform.
-* _timer_: this should be a complete filled out and initialized timer structure that will be used for the PWM generation. Only the PWM frequency depends on this structure
+* _timer_: this should be a complete filled out and initialized timer structure that will be used for the PWM generation. Only the PWM frequency depends on this structure. The timer structure can only utilize timers 2 and 3 for PWM generation. No other timers may be used.
 * _pin_: This should be the desired output pin. Please refer to the [documentation](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) on page 11 and 12 to determine which pins are available for use by your selected PWM channel specified in `channel`.
 * _enable_: this parameter specifies whether the PWM should be enabled after configuration
 * _channel_: this specifies which PWM channel will be used. Each channel can only be used to generate a single PWM waveform.
