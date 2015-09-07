@@ -2,7 +2,7 @@
 This page outlines the structures implemented within the SPI peripheral library within SUBLIBinal. Please select the appropriate structure from the list below to be redirected to appropriate documentation.
 
 ### Structures
-* [[SPI_Data|SPI-Structues#spi_data]]
+* [[SPI_Data|SPI-Structures#spi_data]]
 * [[SPI_Config|SPI-Structures#spi_config]]
 
 ---
