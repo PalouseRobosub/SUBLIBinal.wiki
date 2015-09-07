@@ -53,11 +53,11 @@ The `I2C_Node` structure is used when setting up an I2C transaction. The user sh
 
 **Parameters**  
 * _device_id_: Not used by the library, this allows the user to uniquely identify a device
-* _device_address_: The I2C of the device to talk to
+* _device_address_: The I2C address of the device that is being communicated with
 * _sub_address_: The internal address location of the device that should be read/written
 * _data_buffer_: A pointer that tells the library where the data to be sent can be read from or where the data to be read can be written to. Must be at least as large as _data_size_
-* _data_size_: How many bytes should be read/write
-* _mode_: read or write?
+* _data_size_: This parameter defines how many bytes should be read or written in the transaction.
+* _mode_: This parameter specifies whether the node is reading or writing.
 
 _[[top|I2C-Structures]]_
 
@@ -82,8 +82,8 @@ _[[top|I2C-Structures]]_
 This structure is used for configuration of the I2C during the initialize_I2C() function. The I2C operates using data buffers for the work and result queues, and thus must be handed memory that will remain in scope for the entirety of program execution. Please declare an array either in main or globally and supply a pointer to the array for the result and work buffer pointers. These arrays should not be modified, or the I2C will malfunction.
 
 **Parameters**  
-* _pb_clk_: This parameter is a speed that the peripheral bus clock is running at. This is used to properly set the UART baud rate
-* _channel_: Which I2C channel to configure
+* _pb_clk_: This parameter is a speed that the peripheral bus clock is running at. This is utilized by I2C for setting proper speeds.
+* _channel_: This parameter specifies which I2C channel to configure
 * _rx_buffer_ptr_: This should be a pointer to an array of memory for use by the results buffer of the I2C. For efficient memory usage, it should be a multiple of `sizeof(I2C_Node)`
 * _rx_buffer_size_: This is a size (in bytes) of the data pointed to by `rx_buffer_ptr`.
 * tx_buffer_ptr_: This is a pointer to an array of memory for use by the work buffer of the I2C. This buffer should be different than the RX buffer, as the memory must be distinctly different. For efficient memory usage, it should be a multiple of `sizeof(I2C_Node)`
