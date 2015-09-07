@@ -1,0 +1,32 @@
+# PWM Structures
+This page documents the structures used within the PWM peripheral library of SUBLIBinal. Please select the appropriate structure from the list below to read more about it.
+
+### Structures
+* [[PWM_Config|PWM-Structures#pwm_config]]
+
+---
+
+### PWM_Config
+**Definition**  
+```C
+    typedef struct {
+        float dutyCycle; 
+        Timer_Config timer;
+        Pin pin; //our output pin
+        uint8 enable;
+        PWM_Channel channel;
+    }PWM_Config;
+```
+
+**Description**  
+
+The `PWM_Config` structure is used for configuring a PWM channel for use.
+
+**Parameters**  
+* _dutyCycle_: this should be a value between 0 and 1 and specifies the duty cycle of the PWM waveform.
+* _timer_: this should be a complete filled out and initialized timer structure that will be used for the PWM generation. Only the PWM frequency depends on this structure
+* _pin_: This should be the desired output pin. Please refer to the [documentation](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) on page 11 and 12 to determine which pins are available for use by your selected PWM channel specified in `channel`.
+* _enable_: this parameter specifies whether the PWM should be enabled after configuration
+* _channel_: this specifies which PWM channel will be used. Each channel can only be used to generate a single PWM waveform.
+
+_[[top|PWM-Structures]]_
