@@ -1,5 +1,5 @@
 # I2C Structures
-This page contains information about the structures used within the UART configuration and modification. Please refer to the list below to be redirected to the appropriate documentation.
+This page contains information about the structures used within the I2C configuration and modification. Please refer to the list below to be redirected to the appropriate documentation.
 
 ### Structures
 * [[I2C_Data|I2C-Structures#i2c_data]]
