@@ -5,7 +5,9 @@ The purpose of this wiki is to provide users of SUBLIBinal an easy to understand
 * [[What is SUBLIBinal?| Home#what-is-sublibinal]]
 * [[Supported Peripherals|Home#supported-peripherals]]
 * [[Higher Level Abstractions|Home#higher-level-abstractions]]
+* [[SUBLIBinal Code Examples|Code-Examples]]
 * [[FAQ|SUBLIBinal-FAQ]]
+
 
 ---
 
