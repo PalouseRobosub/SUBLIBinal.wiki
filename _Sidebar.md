@@ -25,6 +25,7 @@
 
 
 ###[[I2C (Two-Wire Interface)|I2C]]
+* [[Design|I2C-Design]]
 * [[Enumerations|I2C-Enumerations]]
 * [[Structures|I2C-Structures]]
 * [[Functions|I2C-Functions]]
