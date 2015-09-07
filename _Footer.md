@@ -1,0 +1,1 @@
+SUBLIBinal was created by the [Palouse Robosub Club](http://robosub.eecs.wsu.edu/).
