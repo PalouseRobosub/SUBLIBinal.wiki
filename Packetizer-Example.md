@@ -1,0 +1,152 @@
+This page contains information describing the packetizer example program. Code examples can be located within the `examples` directory in the repository.
+
+```C
+#include "sublibinal.h"
+#define PB_CLK 15000000 //15 MHz
+
+//...configure processor
+
+//forward declarations
+void timer_callback(void);
+void packetizer_callback(uint8* data, uint8 size);
+
+int main(void) {
+
+    //buffer for uart ISRs
+    uint8 uart_tx_buffer[128], uart_rx_buffer[128];
+
+    //structures for configuring peripherals
+    
+    //Note, it is important to initialize these structures to 0 before use. If not, the variables can be populated with random numbers
+    //if the callback is not set and left as a random number, the program will crash as it will be dereferencing a pointer that does not
+    //point to a valid function.
+    
+    UART_Config uart_config = {0};
+    Timer_Config timer_config = {0};
+    Packetizer_Config packetizer_config = {0};
+    
+    //temp buffer
+    uint8 blah;
+
+    //setup timer peripheral
+    timer_config.frequency = 1000; //We will set our timer to fire at 1 KHz
+    timer_config.which_timer = Timer_1; //We will use timer_1, a type A timer
+    timer_config.callback = &timer_callback; //we will set the callback to the timer_callback function
+                                             //Any time the timer triggers an interrupt, this function will be called.
+    timer_config.enabled = 1; //Enable the timer on initialization
+    initialize_Timer(timer_config); //initialize the timer and begin its execution
+
+    //Configure the UART peripheral
+    uart_config.which_uart = UART_CH_1; //select the first UART channel for us
+    uart_config.pb_clk = PB_CLK; //tell the program how fast our peripheral bush clock is running
+    uart_config.speed = 115200; //provide a baud rate that you wish the microcontroller to transmit and receive at
+    uart_config.rx_buffer_ptr = uart_rx_buffer; //hand the uart a buffer of data to use for a queue
+    uart_config.rx_buffer_size = sizeof(uart_rx_buffer); //tell the program the size of our data buffer
+    uart_config.rx_en = 1; //enable the receive buffer
+    uart_config.tx_buffer_ptr = uart_tx_buffer; //hand the uart configuration a buffer for transmission data
+    uart_config.tx_buffer_size = sizeof(uart_tx_buffer); //tell the program the size of the buffer
+    uart_config.tx_en = 1; //enable transmission on the UART
+    initialize_UART(uart_config);//initialize all of our UART parameters and begin functionality of the UART as per our specifications
+    
+    
+    //Configure the packetizer
+    packetizer_config.callback = &packetizer_callback; //There will be no callback associated with the packetizer. It is unnecessary
+    packetizer_config.control_byte = '!'; //We will use the exclamation point character as our control byte.
+    packetizer_config.uart_config = uart_config; //we must hand the packetizer the uart configuration for proper set up
+    packetizer_config.which_channel = PACKET_UART_CH_1; //our packetizer is running on uart channel 1
+    initialize_packetizer(packetizer_config); //initialize the packetizer
+    
+    //Global interrupt enable. Do this last!
+    INTEnableSystemMultiVectoredInt();
+    asm volatile ("ei"); //reenable interrupts
+
+    while (1) {
+        bg_process_packetizer();
+    }
+
+    return 0;
+}
+
+
+void packetizer_callback(uint8 * data, uint8 size) {
+    //packetizer callback
+    
+    //simply echo the packet back across the UART communication channel as a heartbeat
+    send_packet(PACKET_UART_CH_1, data, size);
+    
+}
+
+void timer_callback(void)
+{
+    uint8 data[3];
+
+    data[0] = 'a';
+    data[1] = 'b';
+    data[2] = 'c';
+
+    //send a data packet
+    //The first byte will be the control byte
+    //The second byte will be the size of the data being sent in the packet
+    //The remaining bytes will be the rest of the data that you are sending; in this case, 'a','b','c'
+    send_packet(PACKET_UART_CH_1, data, sizeof(data));
+}
+```
+In this program, we have a timer running at 1KHz. Every time the timer interrupt occurs, the packetizer is used to send a packet along UART channel 1 containing the string 'abc'. We also utilize the packetizer background process to echo back any information that we receive along the UART channel. The first important portion of code is as follows
+```C
+//Configure the UART peripheral
+    uart_config.which_uart = UART_CH_1; //select the first UART channel for us
+    uart_config.pb_clk = PB_CLK; //tell the program how fast our peripheral bush clock is running
+    uart_config.speed = 115200; //provide a baud rate that you wish the microcontroller to transmit and receive at
+    uart_config.rx_buffer_ptr = uart_rx_buffer; //hand the uart a buffer of data to use for a queue
+    uart_config.rx_buffer_size = sizeof(uart_rx_buffer); //tell the program the size of our data buffer
+    uart_config.rx_en = 1; //enable the receive buffer
+    uart_config.tx_buffer_ptr = uart_tx_buffer; //hand the uart configuration a buffer for transmission data
+    uart_config.tx_buffer_size = sizeof(uart_tx_buffer); //tell the program the size of the buffer
+    uart_config.tx_en = 1; //enable transmission on the UART
+    initialize_UART(uart_config);//initialize all of our UART parameters and begin functionality of the UART as per our specifications
+    
+    
+    //Configure the packetizer
+    packetizer_config.callback = &packetizer_callback; //There will be no callback associated with the packetizer. It is unnecessary
+    packetizer_config.control_byte = '!'; //We will use the exclamation point character as our control byte.
+    packetizer_config.uart_config = uart_config; //we must hand the packetizer the uart configuration for proper set up
+    packetizer_config.which_channel = PACKET_UART_CH_1; //our packetizer is running on uart channel 1
+    initialize_packetizer(packetizer_config); //initialize the packetizer
+```
+It is important to notice that the UART is configured and initialized before the packetizer is initialized. We provide a callback function to be able to receive packets, and we set our control byte to the symbol `!`. We also initialize the packetizer with a UART configuration on UART channel 1 and then configure the packetizer for use by calling `initialize_packetizer`.
+
+```C
+    while (1) {
+        bg_process_packetizer();
+    }
+```
+The packetizer background process is placed within the embedded system loop to allow for the receiving of packets from the other end of the UART channel. Without the background process, data packets cannot be properly received. The background process us crucial only for packet receiving. Transmission can occur without the use of the packetizer background function and does not require a function callback.
+
+```C
+void packetizer_callback(uint8 * data, uint8 size) {
+    //packetizer callback
+    
+    //simply echo the packet back across the UART communication channel as a heartbeat
+    send_packet(PACKET_UART_CH_1, data, size);
+    
+}
+```
+The packetizer callback function is the next important function. This function should accept a pointer to uint8 data and should accept a single uint8 as a size parameter. This function should not return any values. In this function, we take the UART data received in the packet and send it in a new packet back over the UART transmission line. This function currently echos information that it receives back to the sender and can serve as a validation tool to ensure that UART is functioning as intended.
+
+```C
+void timer_callback(void)
+{
+    uint8 data[3];
+
+    data[0] = 'a';
+    data[1] = 'b';
+    data[2] = 'c';
+
+    //send a data packet
+    //The first byte will be the control byte
+    //The second byte will be the size of the data being sent in the packet
+    //The remaining bytes will be the rest of the data that you are sending; in this case, 'a','b','c'
+    send_packet(PACKET_UART_CH_1, data, sizeof(data));
+}
+```
+Within the timer callback function, we additionally construct a packet and transmit it utilizing the packetizer. The packetizer creates a wrapper around the data including the control byte and a size byte. To view more about packet format, please read about the [[packetizer design|Packetizer-Design]]. It is important to note that the data can leave scope once we have called the function `send_packet` and the packetizer will still function as intended.
