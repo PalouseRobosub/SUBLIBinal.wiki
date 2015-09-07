@@ -56,3 +56,15 @@ This program will implement a PWM waveform with a duty cycle of 75% and a freque
 ```
 These two lines are important to understand, as the PWM waveform function does not require the use of _any_ interrupts. The timer callback function for the associated PWM module is initialized to NULL so that interrupts are not generated. The next line is also important, as only timer_2 and timer_3 can be used for PWM waveform generation.
 
+```C
+ 
+    //specify parameters of the PWM module
+    pwm_configuration.channel = PWM_CH_1; //Use PWM_CH_1 for this waveform
+    pwm_configuration.dutyCycle = .75; //Set the duty cycle to 75%
+    pwm_configuration.enable = TRUE; //enable the PWM
+    pwm_configuration.pin = Pin_RPB3; //Set our PWM to output on RB3
+    pwm_configuration.timer = timer_configuration; //Assign the timer to the PWM configuration
+    
+    initialize_PWM(pwm_configuration); //initialize the PWM module
+```
+In this next section, we specify that we would like to use PWM channel 1 with a duty cycle of 75% on pin B3. We also specify that we will enable it when we configure the PWM and we will be sourcing the PWM using timer 2. We then initialize the PWM. After initialization, a PWM waveform is being generated on pin B3.
