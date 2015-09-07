@@ -3,7 +3,7 @@ This page contains information about the high level design philosophy used withi
 
 ### Design
 * [[Background Process|I2C-Design#background-process]]
-* [[I2C_Node Callback]I2C-Design#i2c_node-callback]
+* [[I2C_Node Callback|I2C-Design#i2c_node-callback]]
 
 ---
 
