@@ -17,7 +17,7 @@ This page contains information describing the use of functions relating to the I
 The `initialize_I2C()` function is used for configuring and initializing an I2C channel. This function will configure the I2C hardware for single-master mode, talking at 100 kHz. In addition, it will configure and initialize the given memory buffers.
 
 **Parameters**  
-*_config_: This parameter is an`I2C_Config` structure. The user should fill out all elements of the structure before calling `initialize_I2C()`.
+* _config_: This parameter is an`I2C_Config` structure. The user should fill out all elements of the structure before calling `initialize_I2C()`.
 
 **Return Value**  
 This function returns a pointer to an `I2C_Data` structure. This structure is described in the [[I2C Structures documentation|I2C-Structures#i2c_data]]. This is meant to hand a pointer to the structure for querying I2C status. This structure should not be modified by the user. It is acceptable to not maintain a pointer to the structure in your main program. If you do not keep the pointer returned by this function, the I2C will still function normally.
@@ -35,6 +35,7 @@ _[[top|I2C-Functions]]_
 The `send_I2C()` function will place an I2C Node on the work queue of the I2C for processing. When a node is placed on the queue, it will check if the I2C ISR is idle, and force-start the transaction if necessary. Otherwise, the transaction will begin after the bus has completed any current transactions. This function will copy all contents specified in the `node` parameter, so it may leave scope in user defined functions, with the exception of the `data_buffer`, this memory location must remain valid for the remainder of the transaction.
 
 **Parameters**  
+* _channel_: This parameter specifies which channel will be used for the I2C communication contained within the `node` parameter.
 * _node_: This function accepts a completely filled out `I2C_Node` structure. All parameters of the structure should be filled out. The callback function specified within this node should accept a single I2C_Node data type as an input parameter and should return `void`. This function will be called when a node has finished processing and will be called from the background process. When the ISR completes a transaction for the node, it is moved from the work buffer to the result buffer.
 
 **Return**  
