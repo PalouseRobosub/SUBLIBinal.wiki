@@ -1,18 +1,24 @@
 # Welcome to the SUBLIBinal Wiki!
 The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library. If this is your first time using SUBLIBinal, please see the [[getting started guide|SUBLIBinal-Use]].
 
+### Table of Contents
+* [[Supported Peripherals|Home#supported-peripherals]]
+* [[Higher Level Abstractions|Home#higher-level-abstractions]]
+* [[FAQ|Home#sublibinal-faq]]
+
+
 
 ### Supported Peripherals
 * [[ADC|ADC]]
 * [[External Interrupts|Ext-Int]]
 * [[I2C|I2C]]
-* [[SPI]]
-* [[Timer]]
-* [[UART]]
+* [[SPI|SPI]]
+* [[Timer|Timer]]
+* [[UART|UART]]
 
 ### Higher-Level Abstractions
-* [[PWM]]
-* [[Packetizer]]
+* [[PWM|PWM]]
+* [[Packetizer|Packetizer]]
 
 ### SUBLIBinal FAQ
 * [[What is SUBLIBinal?|Home#what-is-sublibinal]]
