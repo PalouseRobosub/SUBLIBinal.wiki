@@ -3,8 +3,8 @@ This wiki page describes how SUBLIBinal is intended to be used on a basic level.
 
 ### Library Use
 * [[Basic Implementation|SUBLIBinal-Use#basic-implementation]]
-* [[Callback Functions|SUBLIBinal-Use#callback-functions]]
-* [[Background Processes|SUBLIBinal-Use#background-processes]]
+* [[Callback Functions|SUBLIBinal-Use#the-callback-function]]
+* [[Background Processes|SUBLIBinal-Use#the-background-process]]
 * [[Interrupts|SUBLIBinal-Use#interrupts]]
 
 ---
