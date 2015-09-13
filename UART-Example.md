@@ -16,6 +16,13 @@ int main(void) {
     //structures for configuring peripherals
     UART_Config uart_config = {0};
     Timer_Config timer_config = {0};
+
+
+    //peripheral pin select for UART
+    ANSELA = ANSELB = 0;
+    RPB15R = 1; //RPB15 is U1TX
+    TRISBbits.TRISB13 = 1;
+    U1RXR = 0b11; //RPB13 is U1RX
     
     //temp buffer
     uint8 blah;
