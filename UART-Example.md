@@ -22,6 +22,7 @@ int main(void) {
 
     //setup peripherals
     timer_config.frequency = 1000; //Set the timer to operate at 1KHz
+    tmer_config.pbclk = PB_CLK; //Specify the peripheral bus clock speed
     timer_config.which_timer = Timer_1; //Use timer 1
     timer_config.callback = &timer_callback; //Hand a callback function for the ISR functionality
     timer_config.enabled = 1; //Enable the timer
