@@ -68,7 +68,7 @@ int main(void) {
     asm volatile ("ei"); //reenable interrupts
 
     while (1) {
-        bg_process_packetizer();
+        bg_process_packetizer(PACKET_UART_CH_1);
     }
 
     return 0;
@@ -124,7 +124,7 @@ It is important to notice that the UART is configured and initialized before the
 
 ```C
     while (1) {
-        bg_process_packetizer();
+        bg_process_packetizer(PACKET_UART_CH_1);
     }
 ```
 The packetizer background process is placed within the embedded system loop to allow for the receiving of packets from the other end of the UART channel. Without the background process, data packets cannot be properly received. The background process us crucial only for packet receiving. Transmission can occur without the use of the packetizer background function and does not require a function callback.
