@@ -4,11 +4,11 @@ This page contains a program example implementation of different peripherals uti
 * [[ADC|ADC-Example]]
 * [[External Interrupt|Ext-Int-Example]]
 * [[I2C|I2C-Example]]
-* [[PAcketizer|PAcketizer-Example]]
+* [[Packetizer|PAcketizer-Example]]
 * [[PWM|PWM-Example]]
 * [[SPI|SPI-Example]]
 * [[Timer|Timer-Example]]
 * [[UART|UART-Example]]
 
-Please note that the code examples and everything within the library are licensed under the GLPv3 license.
+Please note that the code examples and everything within the library are licensed under the GPLv3 license.
 
