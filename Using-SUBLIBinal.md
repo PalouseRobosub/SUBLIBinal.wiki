@@ -2,10 +2,10 @@
 This wiki page will guide you through the process of implementing SUBLIBinal and MPLABX assuming that you have a fresh install of linux (or any other operating system) on your computer.
 
 ### Steps:
-- [[Step 1: Install MPLABX|Using-SUBLIBinal#install-mplabx]]
+- Step 1: [[Install MPLABX|Using-SUBLIBinal#install-mplabx]]
 - Step 2: [[Clone SUBLIBinal|Using-SUBLIBinal#clone-sublibinal]] or [[Download the Source Code|Using-SUBLIBinal#download-the-source-code]]
-- [[Step 3: Configure MPLABX Projects|Using-SUBLIBinal#configure-mplabx-projects]]
-- [[Step 4: Verify Functionality|Using-SUBLIBinal#verify-functionality]]
+- Step 3: [[Configure MPLABX Projects|Using-SUBLIBinal#configure-mplabx-projects]]
+- Step 4: [[Verify Functionality|Using-SUBLIBinal#verify-functionality]]
 
 ---
 
