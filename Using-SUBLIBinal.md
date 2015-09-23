@@ -22,6 +22,16 @@ _[[top|Using-SUBLIBinal]]_
 
 ---
 
+### Download the Source Code
+SUBLIBinal source code and library object file can be easily downloaded through GitHub releases! Simply 
+download the [release](https://github.com/PalouseRobosub/SUBLIBinal/releases) by downloading the object file and the source code. Place the source code and the object file into an easy to access directory, as you will include this directory in your MPLABX projects. 
+
+Alternatively, you can simply use the source code to create your own project within MPLABX. Simply download the source code and create a new library project in MPLABX. Include all source and header files and build the library project. Then, in all subsequent projects that use the library, include your library project in the "library" folder. This replaces the need for an object file.
+
+_[[top|Using-SUBLIBinal]]_
+
+---
+
 ### Clone SUBLIBinal
 Clone the SUBLIBinal repository onto a directory in your computer using any git tool of your choice. The repository contains project files for MPLABX to use as configuration.
 On windows, [Git Extensions](http://sourceforge.net/projects/gitextensions/) can be a great tool for working with git repositories.
@@ -30,6 +40,7 @@ On linux, navigate to your desired directory in the command line and type the co
 ```
 git clone git@github.com:PalouseRobosub/SUBLIBinal.git
 ```
+This will create a repository of the code on your own local machine so that you may build your own library project. Please refer to [[downloading the source code|Using-SUBLIBinal#download-the-source-code]] for information about how to create a library project.
 
 _[[top|Using-SUBLIBinal]]_
 
