@@ -26,6 +26,8 @@ _[[top|Using-SUBLIBinal]]_
 SUBLIBinal source code and library object file can be easily downloaded through GitHub releases! Simply 
 download the [release](https://github.com/PalouseRobosub/SUBLIBinal/releases) by downloading the object file and the source code. Place the source code and the object file into an easy to access directory, as you will include this directory in your MPLABX projects. 
 
+Instead of the library object file, feel free to include the library project folder included in the proj/ folder of the repository. This project file should be included in the "library" folder within your MPLABX project.
+
 Alternatively, you can simply use the source code to create your own project within MPLABX. Simply download the source code and create a new library project in MPLABX. Include all source and header files and build the library project. Then, in all subsequent projects that use the library, include your library project in the "library" folder. This replaces the need for an object file.
 
 _[[top|Using-SUBLIBinal]]_
@@ -59,16 +61,14 @@ Create a new MPLABX project (File->New Project).
 Now, configure the project for SUBLIBinal.
 
 1. Right click the project and select Project Properties.
-2. Navigate down to xc32-gcc and select (underneath Conf->XC32 submenues)
+2. Navigate down to xc32-gcc and select (underneath Conf->XC32 sub-menus)
 3. Set Option categories to "Preprocessing and messages"
-4. Modify "Include directories" to include the location that you placed the SUBLIBinal source code.
-5. Select Apply.
-6. Now, navigate to Libraries
-7. Select "Add Library/Object File..."
-8. Select the object file from the obj directory in the cloned repository.
-9. Select Apply, then OK.
+4. Modify "Include directories" to include the include/ folder of the SUBLIBinal repository.
+5. Select Apply, then OK.
 
-Your project should now be configured to properly use SUBLIBinal! To alternatively include the library object file, right click on the "Libraries" folder within your project and navigate to the object file for SUBLIBinal located in the obj/ directory of the respitory.
+Now, you may either include the library project file or the binary file in your project. Right click the "library" folder in your project and select "Add Library Project" to add the project file included in the repository or select "Add Library/Object File" to add the object file included in the release. Either of these methods will add SUBLIBinal library functionality to your project.
+
+Your project should now be configured to properly use SUBLIBinal!
 
 _[[top|Using-SUBLIBinal]]_
 
