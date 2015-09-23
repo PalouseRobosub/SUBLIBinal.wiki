@@ -3,7 +3,7 @@ This wiki page will guide you through the process of implementing SUBLIBinal and
 
 ### Steps:
 - [[Step 1: Install MPLABX|Using-SUBLIBinal#install-mplabx]]
-- [[Step 2: Clone SUBLIBinal|Using-SUBLIBinal#clone-sublibinal]]
+- Step 2: [[Clone SUBLIBinal|Using-SUBLIBinal#clone-sublibinal]] or [[Download the Source Code|Using-SUBLIBinal#download-the-source-code]]
 - [[Step 3: Configure MPLABX Projects|Using-SUBLIBinal#configure-mplabx-projects]]
 - [[Step 4: Verify Functionality|Using-SUBLIBinal#verify-functionality]]
 
@@ -16,6 +16,48 @@ Install MPLABX from [here](http://www.microchip.com/pagehandler/en-us/family/mpl
 
 It is also necessary to install the [XC32 Compiler v1.40](http://www.microchip.com/pagehandler/en-us/devtools/mplabxc/home.html).
 
+_[[top|Using-SUBLIBinal]]_
+
 ---
 
+### Clone SUBLIBinal
+Clone the SUBLIBinal repository onto a directory in your computer using any git tool of your choice. The repository contains project files for MPLABX to use as configuration.
+On windows, [Git Extensions](http://sourceforge.net/projects/gitextensions/) can be a great tool for working with git repositories.
+
+On linux, navigate to your desired directory in the command line and type the command (git must be installed)
+```
+git clone git@github.com:PalouseRobosub/SUBLIBinal.git
+```
+
 _[[top|Using-SUBLIBinal]]_
+
+---
+
+### Configure MPLABX Projects
+The next step will walk through how to configure an MPLABX project to utilize the SUBLIBinal library.
+Create a new MPLABX project (File->New Project).
+
+1. Select Standalone Project -> Next.
+2. Select the PIC32MX250F128B for the Device parameter, then select Next.
+3. Select the Licensed Debugger, then select Next.
+4. Select the XC32 Compiler, then select next.
+5. Enter a project name and select Finish.
+
+Now, configure the project for SUBLIBinal.
+1. Right click the project and select Project Properties.
+2. Navigate down to xc32-gcc and select (underneath Conf->XC32 submenues)
+3. Set Option categories to "Preprocessing and messages"
+4. Modify "Include directories" to include the location that you placed the SUBLIBinal source code.
+5. Select Apply.
+6. Now, navigate to Libraries
+7. Select "Add Library/Object File..."
+8. Select the object file from the obj directory in the cloned repository.
+9. Select Apply, then OK.
+
+Your project should now be configured to properly use SUBLIBinal! To alternatively include the library object file, right click on the "Libraries" folder within your project and navigate to the object file for SUBLIBinal located in the obj/ directory of the respitory.
+
+_[[top|Using-SUBLIBinal]]_
+
+---
+
+### Verify Functionality
