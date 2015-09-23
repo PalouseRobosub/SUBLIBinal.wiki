@@ -46,6 +46,7 @@ Create a new MPLABX project (File->New Project).
 5. Enter a project name and select Finish.
 
 Now, configure the project for SUBLIBinal.
+
 1. Right click the project and select Project Properties.
 2. Navigate down to xc32-gcc and select (underneath Conf->XC32 submenues)
 3. Set Option categories to "Preprocessing and messages"
