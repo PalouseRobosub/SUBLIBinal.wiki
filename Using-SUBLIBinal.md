@@ -7,7 +7,9 @@ This wiki page will guide you through the process of implementing SUBLIBinal and
 - Step 3: [[Configure MPLABX Projects|Using-SUBLIBinal#configure-mplabx-projects]]
 - Step 4: [[Verify Functionality|Using-SUBLIBinal#verify-functionality]]
 
+
 ---
+
 
 ### Install MPLABX
 The first thing you must to is install MPLABX development environment. MPLABX is used for programming PIC microcontrollers and has been developed by Microchip. 
