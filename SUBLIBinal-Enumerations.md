@@ -54,6 +54,8 @@ typedef enum {
 ```
 The `Pin` enumeration is used for peripheral pin select. This will specify which pin the internal peripheral library should use for output on the physical microcontroller. Please be advised, one pin should not be assigned to multiple functions. To see what pins are available for which functions, please refer to the PIC32MX250F128B microcontroller Documentation on [IO Ports](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) (Page 9-12).
 
+_[[top|SUBLIBinal-Enumerations]]_
+
 ### boolean
 ```C
     typedef enum {
@@ -62,4 +64,5 @@ The `Pin` enumeration is used for peripheral pin select. This will specify which
     } boolean;
 ```
 This enumeration is to simply display true and false parameters for code readability.
+
 _[[top|SUBLIBinal-Enumerations]]_
