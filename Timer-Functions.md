@@ -22,48 +22,57 @@ This function will initialize a timer. The function will attempt to generate app
 * _config_:  `config` is a `Timer_Config` structure that has been filled out with all relevant parameters. All parameters should be filled out, with the exception of the callback function, which is optional.
 
 **Return**:   
-This function may return an error code. The only error codes that this function may return will be 'ERR_TIMER_FREQ_UNATTAINABLE'. This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low). If this error occurs, the library will assign the divider to 256 and the period to 65535 (maximum period). Otherwise, this function will return 'ERR_NO_ERR' on successful completion.
+* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'config.which_timer' is not a valid timer enumeration.
+* 'ERR_TIMER_FREQ_UNATTAINABLE': This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low).
+* 'ERR_NO_ERR': There is no error and the function completed successfully.
 
   
 _[[top|Timer-Functions]]_
   ---
 ### disable_Timer
 **Prototype**  
-`void disable_Timer(Timer_Config config);`  
+`Error disable_Timer(Timer_Type which_timer);`  
 
 **Description**:  
 This function will disable a timer and its associated interrupts. The current TIMER value is not reset.
 
 **Parameters**:  
-* _config_:  `config` is a `Timer_Config` structure that has been filled out. The only parameter that must strictly be filled out for this function is the `which_timer` parameter so that the function can properly disable the correct timer.
+* _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 
+**Return**:   
+* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
+* 'ERR_NO_ERR': The function completed normally.
   
   
 _[[top|Timer-Functions]]_
   ---
 ### enable_Timer
 **Prototype**  
-`void enable_Timer(Timer_Config config);`  
+`Error enable_Timer(Timer_Type which_timer);`  
 
 **Description**:  
 This function will enable a timer and its associated interrupt. The interrupt is only activated if the callback function parameter is not `NULL`.
 
 **Parameters**:  
-* _config_:  `config` is a `Timer_Config` structure that has been filled out. The only parameter that must strictly be filled out for this function is the `which_timer` parameter so that the function can properly disable the correct timer.
+* _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 
+**Return**:   
+* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
+* 'ERR_NO_ERR': The function completed normally.
+  
   
   
 _[[top|Timer-Functions]]_
   ---
 ### update_period_Timer
 **Prototype**  
-`Error update_period_Timer(Timer_Config config, int period);`
+`Error update_period_Timer(Timer_Type which_timer, int period);`
 
 **Description**:  
 This function updates the period of a timer. This function will only touch the period register of a timer and will not change the divider or the enable of the timer. This function will also reset the current value in the timer register to avoid problems associated with timer overflow.
 
 **Parameters**:  
-* _config_:  `config` is a `Timer_Config` structure that has been filled out. The only parameter that must strictly be filled out for this function is the `which_timer` parameter so that the function can properly disable the correct timer.
+* _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 * _period_:  The `period` parameter should be an integer that you would like the timer period to be set to.
 
 **Return**:   
@@ -74,13 +83,13 @@ _[[top|Timer-Functions]]_
   ---
 ### update_frequency_Timer
 **Prototype**  
-`Error update_frequency_Timer(Timer_Config config, float frequency);`  
+`Error update_frequency_Timer(Timer_Type which_timer, float frequency);`  
 
 **Description**:  
 This function will manually update the frequency of the supplied timer. Both the divider and the period of the timer will be changed. The calculation that `update_frequency_Timer` completes to determine divider and period is identical to that used by the `initialize_Timer` function, and behavior will be identical. The TIMER value will also be reset to 0 to avoid issues associated with timer overflow.
 
 **Parameters**:
-* _config_:  `config` is a `Timer_Config` structure that has been filled out. The only parameter that must strictly be filled out for this function is the `which_timer` parameter so that the function can properly disable the correct timer.
+* _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 * _frequency_:  The `frequency` parameter is a value that the specified timer should be set to interrupt at. 
 
 **Return**:   
@@ -92,13 +101,13 @@ _[[top|Timer-Functions]]_
   
 ### update_divider_Timer
 **Prototype**:  
-`Error update_divider_Timer(Timer_Config config, Clock_Divider div);`
+`Error update_divider_Timer(Timer_Type which_timer, Clock_Divider div);`
 
 **Description**:  
 The `update_divider_Timer` function will simply update the timer divider associated with the configuration parameter. This function will not modify the period register or the current TIMER value.
 
 **Parameters**:  
-* _config_:  `config` is a `Timer_Config` structure that has been filled out. The only parameter that must strictly be filled out for this function is the `which_timer` parameter so that the function can properly disable the correct timer.
+* _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 * _div_:  The `div` parameter is used to specify what the divider should be. Please note, if you are specifying a new divider for `Timer_1`, it will automatically upgrade to the closest divider available for timer 1. That is, if you attempt to update to `Div_2`, it will instead update to `Div_8`.
 
 **Return**:   
