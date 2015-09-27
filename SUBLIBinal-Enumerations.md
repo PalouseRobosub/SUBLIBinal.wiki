@@ -3,6 +3,7 @@ This page contains information about global SUBLIBinal enumerations. These enume
 ### Enumerations:
 * [[Error|SUBLIBinal-Enumerations#error]]
 * [[Pin|SUBLIBinal-Enumerations#pin]]
+* [[boolean|SUBLIBinal-Enumerations#boolean]]
 
 ---  
 
@@ -53,4 +54,12 @@ typedef enum {
 ```
 The `Pin` enumeration is used for peripheral pin select. This will specify which pin the internal peripheral library should use for output on the physical microcontroller. Please be advised, one pin should not be assigned to multiple functions. To see what pins are available for which functions, please refer to the PIC32MX250F128B microcontroller Documentation on [IO Ports](http://ww1.microchip.com/downloads/en/DeviceDoc/61120E.pdf) (Page 9-12).
 
+### boolean
+```C
+    typedef enum {
+        FALSE,
+        TRUE
+    } boolean;
+```
+This enumeration is to simply display true and false parameters for code readability.
 _[[top|SUBLIBinal-Enumerations]]_
