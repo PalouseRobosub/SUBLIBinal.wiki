@@ -10,6 +10,9 @@ This page contains information about global SUBLIBinal enumerations. These enume
 ```C
 typedef enum {
     ERR_NO_ERR, 
+    ERR_TIMER_FREQ_UNATTAINABLE,
+    ERR_INVALID_DIVIDER,
+    ERR_INVALID_PERIOD,
     ERR_INVALID_SEND, 
     ERR_QUEUE_FULL, 
     ERR_QUEUE_INVALID_READ, 
