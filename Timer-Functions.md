@@ -23,7 +23,7 @@ This function will initialize a timer. The function will attempt to generate app
 
 **Return**:   
 * `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `config.which_timer` is not a valid timer enumeration.
-* `ERR_TIMER_FREQ_UNATTAINABLE`: This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low).
+* `ERR_TIMER_FREQ_UNATTAINABLE`: This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low). When this occurs, the period is set to 65535 and the divider is set to `Div_256` and the function will complete normally.
 * `ERR_NO_ERR`: There is no error and the function completed successfully.
 
   
@@ -76,7 +76,9 @@ This function updates the period of a timer. This function will only touch the p
 * _period_:  The `period` parameter should be an integer that you would like the timer period to be set to.
 
 **Return**:   
-This function may return the error code 'ERR_INVALID_PERIOD' if the supplied period parameter exceeds 65535 or falls below 1. Any value outside of these ranges is considered an invalid period value. Otherwise, the function will return 'ERR_NO_ERR'.
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
+* `ERR_NO_ERR`: The function completed normally.
+* `ERR_INVALID_PERIOD`: This error code will be thrown if a period greater than 65535 or less than 1 is entered into the function. When this occurs, `period` will be set to either 1 if it was less than 1 or 65535 if it was greater than 65535 and the function will complete normally. 
   
   
 _[[top|Timer-Functions]]_
@@ -93,8 +95,10 @@ This function will manually update the frequency of the supplied timer. Both the
 * _frequency_:  The `frequency` parameter is a value that the specified timer should be set to interrupt at. 
 
 **Return**:   
-This function may return an error code. The only error codes that this function may return will be 'ERR_TIMER_FREQ_UNATTAINABLE'. This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low). If this error occurs, the library will assign the divider to 256 and the period to 65535 (maximum period). Otherwise, this function will return 'ERR_NO_ERR' on successful completion.
-  
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `which_timer` is not a valid timer enumeration.
+* `ERR_TIMER_FREQ_UNATTAINABLE`: This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low). When this occurs, the period is set to 65535 and the divider is set to `Div_256` and the function will complete normally.
+* `ERR_NO_ERR`: There is no error and the function completed successfully.
+
   
 _[[top|Timer-Functions]]_
  ---
@@ -111,6 +115,8 @@ The `update_divider_Timer` function will simply update the timer divider associa
 * _div_:  The `div` parameter is used to specify what the divider should be. Please note, if you are specifying a new divider for `Timer_1`, it will automatically upgrade to the closest divider available for timer 1. That is, if you attempt to update to `Div_2`, it will instead update to `Div_8`.
 
 **Return**:   
-This function may return the error code 'ERR_INVALID_DIVIDER' if a divider is specified for timer_1 that timer_1 can not achieve. Timer 1 may only accept dividers of Div_1, Div_8, Div_64, or Div_256. Any other divider will cause an error. Otherwise, this function will return 'ERR_NO_ERR'.
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `which_timer` is not a valid timer enumeration.
+* 'ERR_INVALID_DIVIDER': Returned if a divider is specified for `Timer_1` that `Timer_1` can not achieve. `Timer_1` may only accept dividers of `Div_1`, `Div_8`, `Div_64`, or `Div_256`. Any other divider will cause an error. 
+* 'ERR_NO_ERR': The function completed successfully
 
 _[[top|Timer-Functions]]_
