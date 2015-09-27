@@ -22,9 +22,9 @@ This function will initialize a timer. The function will attempt to generate app
 * _config_:  `config` is a `Timer_Config` structure that has been filled out with all relevant parameters. All parameters should be filled out, with the exception of the callback function, which is optional.
 
 **Return**:   
-* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'config.which_timer' is not a valid timer enumeration.
-* 'ERR_TIMER_FREQ_UNATTAINABLE': This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low).
-* 'ERR_NO_ERR': There is no error and the function completed successfully.
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `config.which_timer` is not a valid timer enumeration.
+* `ERR_TIMER_FREQ_UNATTAINABLE`: This code will be thrown when a frequency is specified that the timer can not achieve (this will occur if the frequency is too low).
+* `ERR_NO_ERR`: There is no error and the function completed successfully.
 
   
 _[[top|Timer-Functions]]_
@@ -40,8 +40,8 @@ This function will disable a timer and its associated interrupts. The current TI
 * _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 
 **Return**:   
-* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
-* 'ERR_NO_ERR': The function completed normally.
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
+* `ERR_NO_ERR`: The function completed normally.
   
   
 _[[top|Timer-Functions]]_
@@ -57,8 +57,8 @@ This function will enable a timer and its associated interrupt. The interrupt is
 * _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
 
 **Return**:   
-* 'ERR_INVALID_ENUM': This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
-* 'ERR_NO_ERR': The function completed normally.
+* `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
+* `ERR_NO_ERR`: The function completed normally.
   
   
   
