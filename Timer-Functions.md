@@ -118,6 +118,6 @@ The `update_divider_Timer` function will simply update the timer divider associa
 **Return**:   
 * `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `which_timer` is not a valid timer enumeration.
 * 'ERR_INVALID_DIVIDER': Returned if a divider is specified for `Timer_1` that `Timer_1` can not achieve. `Timer_1` may only accept dividers of `Div_1`, `Div_8`, `Div_64`, or `Div_256`. Any other divider will cause an error. 
-* 'ERR_NO_ERR': The function completed successfully
+* `ERR_NO_ERR`: The function completed successfully
 
 _[[top|Timer-Functions]]_
