@@ -85,13 +85,14 @@ _[[top|Timer-Functions]]_
   ---
 ### update_frequency_Timer
 **Prototype**  
-`Error update_frequency_Timer(Timer_Type which_timer, float frequency);`  
+`Error update_frequency_Timer(Timer_Type which_timer, int pbclk, float frequency);`  
 
 **Description**:  
 This function will manually update the frequency of the supplied timer. Both the divider and the period of the timer will be changed. The calculation that `update_frequency_Timer` completes to determine divider and period is identical to that used by the `initialize_Timer` function, and behavior will be identical. The TIMER value will also be reset to 0 to avoid issues associated with timer overflow.
 
 **Parameters**:
 * _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
+* _pbclk_: This specifies the peripheral bus clock that the timer is using. Supply the peripheral bus clock supplied in the timer configuration structure.
 * _frequency_:  The `frequency` parameter is a value that the specified timer should be set to interrupt at. 
 
 **Return**:   
