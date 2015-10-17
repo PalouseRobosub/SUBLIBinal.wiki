@@ -22,6 +22,7 @@
 * [[Enumerations|Ext-Int-Enumerations]]
 * [[Structures|Ext-Int-Structures]]
 * [[Functions|Ext-Int-Functions]]
+* [[Pins|External-Interrupt-Pins]]
 
 ---
 
