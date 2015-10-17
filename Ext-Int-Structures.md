@@ -23,7 +23,7 @@ The `Interrupt_Config` structure is used for interrupt initialization and updati
 
 **Parameters**
 * _extInt_: `extInt` specifies which interrupt should be modified.
-* _pin_: `pin` specifies which pin should be used as the interrupt trigger.
+* _pin_: `pin` specifies which pin should be used as the interrupt trigger. To see available pins, please refer to the [[pin documentation|External-Interrupt-Pins]].
 * _polarity_: this specifies what type of edge an interrupt should be triggered on.
 * _enable_: this defines whether an interrupt is enabled on initialization or not.
 * _resistor_: this specifies whether a pull-up or pull-down resistor should be used internally.
