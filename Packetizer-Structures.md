@@ -24,7 +24,7 @@ This structure is used for the initialization of the packetizer module of SUBLIB
 * _which_channel_: This parameter specifies which channel the packetizer is to be configured for.
 * _control_byte_: The control byte is an ASCII byte of data to specify the beginning of a packet.
 * _callback_: The callback function for packetizer is used in the packetizer background process for processing of received packets. The callback function should accept a data pointer and a data size parameter so that the callback function has access to the received data. The callback function is crucial for receiving data on the packetizer.
-* _uart_config_: This parameter is a completely filled out and initialized UART configuration structure. The UART should be configured before being handed to the packetizer.
+* _uart_config_: This parameter is a completely filled out UART structure. You do not need to initialize the UART before handing the configuration to this function.
 
 
 _[[top|Packetizer-Structures]]_
