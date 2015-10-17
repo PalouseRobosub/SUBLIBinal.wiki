@@ -47,6 +47,7 @@
 * [[Enumerations|PWM-Enumerations]]
 * [[Structures|PWM-Structures]]
 * [[Functions|PWM-Functions]]
+* [[Pins|PWM-Pins]]
 
 ---
 
@@ -68,6 +69,7 @@
 * [[Enumerations|UART-Enumerations]]
 * [[Structures|UART-Structures]]
 * [[Functions|UART-Functions]]
+* [[Pins|UART-Pins]]
 
 ---
 ### [[Code Examples|Code-Examples]]
