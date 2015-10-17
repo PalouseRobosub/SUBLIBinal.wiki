@@ -1,4 +1,4 @@
-> # External Interrupt Pins
+# External Interrupt Pins
 
 This page defines what pins may be used for external interrupts.
 
