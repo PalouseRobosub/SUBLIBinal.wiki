@@ -70,7 +70,8 @@ External interrupts have been changed in the following ways:
     } Interrupt_Config;
 ```
 The pins parameter is a bitfield of all chosen PCINT pins to be enabled for the respective PCINT. To enable PCINT0 and PCINT3 pins for `extInt = PCINT0`, you would supply the value of `(1<<0)|(1<<3)`. If you supplied the value `(1<<0)|(1<<3)` when `extInt = PCINT1`, PCINT8 and PCINT11 pins would be enabled to trigger PCINT1.
-Please note: When working with pin change interrupts, polarity and resistor values are not used!
+
+**Please note**: When working with pin change interrupts, polarity and resistor values are not used!
 
 __[[top|Arduino-Changes]]__
 
