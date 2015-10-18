@@ -28,6 +28,8 @@ These are the only channels available on the ATMega328P.
 
 __[[top|Arduino-Changes]]__
 
+---
+
 ####External Interrupt Changes
 External interrupts have been changed in the following ways:
  - Addition of pin change interrupts (an interrupt will be generated on the toggle of any enabled pin change pins). PCINT2 is triggered by a pin change on any of enabled PC[23:16], PCINT1 is triggered by a pin change on any of enabled PC[15:8], and PCINT0 is triggered by a pin change on any of enabled PC[7:0] regardless of the data direction of these pins.
@@ -71,23 +73,38 @@ The pins parameter is a bitfield of all chosen PCINT pins to be enabled for the 
 
 __[[top|Arduino-Changes]]__
 
+---
+
+
 ####I2C Changes
 
 __[[top|Arduino-Changes]]__
 
+---
+
+
 ####UART Changes
 
 __[[top|Arduino-Changes]]__
+
+---
+
 
 
 ####Timer Changes
 
 __[[top|Arduino-Changes]]__
 
+---
+
+
 ####SPI Changes
 
 
 __[[top|Arduino-Changes]]__
+
+---
+
 
 ####PWM Changes
 
