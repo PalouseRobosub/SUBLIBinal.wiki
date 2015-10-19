@@ -1,8 +1,6 @@
 # Timer Example
 This page contains information describing the provided timer example. Examples can be located in the `example` folder within the repository.
 
----  
-
 ```C
 /********************************************************
  *   File Name: timer_ex.c
