@@ -2,10 +2,20 @@
 This page contains information describing the I2C example program. All example files can be located within the `example` directory in the repository.
 
 ```C
-#include "sublibinal.h"
-#define PB_CLK 15000000 //15 MHz
+/********************************************************
+ *   File Name: i2c_ex.c
+ *
+ *   Description:
+ *              Main file
+ *
+ *
+ *********************************************************/
 
-//...configure processor
+/*************************************************************************
+ System Includes
+ ************************************************************************/
+#include "sublibinal.h"
+#include "sublibinal_config.h"
 
 //forward declarations
 void timer_callback(void);
@@ -14,10 +24,14 @@ void i2c_callback(I2C_Node node);
 //global variables
 uint8 sensor_data[6]; //buffer for sensor data to be stored
 
+/*************************************************************************
+ Main Function
+ ************************************************************************/
 int main(void) {
 
     //buffer for uart ISRs
     uint8 uart_tx_buffer[128], uart_rx_buffer[128];
+    uint8 i2c_tx_buffer[128], i2c_rx_buffer[128];
 
     //structures for configuring peripherals
     UART_Config uart_config = {0};
@@ -27,16 +41,10 @@ int main(void) {
     
     //temp buffer
     uint8 blah;
-
-    //peripheral pin select for UART
-    ANSELA = ANSELB = 0;
-    RPB15R = 1; //RPB15 is U1TX
-    TRISBbits.TRISB13 = 1;
-    U1RXR = 0b11; //RPB13 is U1RX
-
+    
     //setup peripherals
     timer_config.frequency = 1000; //Set the timer to 1KHz
-    timer_config.pbclk = PB_CLK; //specify the speed of the peripheral bus clock
+    timer_config.pbclk = PB_CLK; //Specify the speed of the peripheral bus clock
     timer_config.which_timer = Timer_1; //Specify timer 1 as our selected device
     timer_config.callback = &timer_callback; //Specify the timer callback function
     timer_config.enabled = 1; //enable the timer
@@ -48,14 +56,14 @@ int main(void) {
     uart_config.tx_buffer_ptr = uart_tx_buffer; //Provide a pointer to a data buffer
     uart_config.tx_buffer_size = sizeof(uart_tx_buffer); //provide the size of the data buffer
     uart_config.tx_en = 1; //enable the uart
-    initialize_UART(uart_config); //initialize the uart module
+    uart_config.tx_pin = Pin_RPB15; //select the TX pin
 
     packet_config.control_byte = 0x0A; //set the control byte for the packetizer
     packet_config.which_channel = PACKET_UART_CH_1; //specify use of UART channel 1 for the packetizer
     packet_config.uart_config = uart_config; //specify the UART configuration to reference
     packet_config.callback = NULL; //Set there to be no callback
     initialize_packetizer(packet_config); //Initialize the packetizer module
- 
+    
     i2c_config.callback = NULL; //No I2C callback function
     i2c_config.channel = I2C_CH_1; //Using I2C channel 1
     i2c_config.pb_clk = PB_CLK; //specify the peripheral bus clock
@@ -66,8 +74,7 @@ int main(void) {
     initialize_I2C(i2c_config); //initialize the I2C
  
     //Global interrupt enable. Do this last!
-    INTEnableSystemMultiVectoredInt();
-    asm volatile ("ei"); //reenable interrupts
+	enable_Interrupts();
 
     while (1) {
         //put background processes here
