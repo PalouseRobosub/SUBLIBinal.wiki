@@ -1,25 +1,32 @@
 This page contains information describing the packetizer example program. Code examples can be located within the `examples` directory in the repository.
 
 ```C
-#include "sublibinal.h"
-#define PB_CLK 15000000 //15 MHz
+/********************************************************
+ *   File Name: packetizer.c
+ *
+ *   Description:
+ *              Main file
+ *
+ *
+ *********************************************************/
 
-//...configure processor
+/*************************************************************************
+ System Includes
+ ************************************************************************/
+#include "sublibinal.h"
+#include "sublibinal_config.h"
 
 //forward declarations
 void timer_callback(void);
 void packetizer_callback(uint8* data, uint8 size);
 
+/*************************************************************************
+ Main Function
+ ************************************************************************/
 int main(void) {
 
     //buffer for uart ISRs
     uint8 uart_tx_buffer[128], uart_rx_buffer[128];
-
-    //peripheral pin select for UART
-    ANSELA = ANSELB = 0;
-    RPB15R = 1; //RPB15 is U1TX
-    TRISBbits.TRISB13 = 1;
-    U1RXR = 0b11; //RPB13 is U1RX
 
     //structures for configuring peripherals
     
@@ -33,10 +40,10 @@ int main(void) {
     
     //temp buffer
     uint8 blah;
-
+    
     //setup timer peripheral
     timer_config.frequency = 1000; //We will set our timer to fire at 1 KHz
-    timer_config.pbclk = PB_CLK; //Specify the peripheral bus clock speed
+    timer_config.pbclk = PB_CLK; //Specify peripheral bus clock speed
     timer_config.which_timer = Timer_1; //We will use timer_1, a type A timer
     timer_config.callback = &timer_callback; //we will set the callback to the timer_callback function
                                              //Any time the timer triggers an interrupt, this function will be called.
@@ -49,11 +56,13 @@ int main(void) {
     uart_config.speed = 115200; //provide a baud rate that you wish the microcontroller to transmit and receive at
     uart_config.rx_buffer_ptr = uart_rx_buffer; //hand the uart a buffer of data to use for a queue
     uart_config.rx_buffer_size = sizeof(uart_rx_buffer); //tell the program the size of our data buffer
-    uart_config.rx_en = 1; //enable the receive buffer
+    uart_config.rx_pin = Pin_RPB13; //set the UART rx pin to be RPB13
+	uart_config.rx_en = 1; //enable the receive buffer
     uart_config.tx_buffer_ptr = uart_tx_buffer; //hand the uart configuration a buffer for transmission data
     uart_config.tx_buffer_size = sizeof(uart_tx_buffer); //tell the program the size of the buffer
-    uart_config.tx_en = 1; //enable transmission on the UART
-    initialize_UART(uart_config);//initialize all of our UART parameters and begin functionality of the UART as per our specifications
+    uart_config.rx_pin = Pin_RPB15; //set the UART tx pin to be RPB15
+	uart_config.tx_en = 1; //enable transmission on the UART
+	initialize_UART(uart_config);//initialize all of our UART parameters and begin functionality of the UART as per our specifications
     
     
     //Configure the packetizer
@@ -64,8 +73,7 @@ int main(void) {
     initialize_packetizer(packetizer_config); //initialize the packetizer
     
     //Global interrupt enable. Do this last!
-    INTEnableSystemMultiVectoredInt();
-    asm volatile ("ei"); //reenable interrupts
+	enable_Interrupts();
 
     while (1) {
         bg_process_packetizer(PACKET_UART_CH_1);
@@ -82,7 +90,6 @@ void packetizer_callback(uint8 * data, uint8 size) {
     send_packet(PACKET_UART_CH_1, data, size);
     
 }
-
 void timer_callback(void)
 {
     uint8 data[3];
@@ -120,7 +127,7 @@ In this program, we have a timer running at 1KHz. Every time the timer interrupt
     packetizer_config.which_channel = PACKET_UART_CH_1; //our packetizer is running on uart channel 1
     initialize_packetizer(packetizer_config); //initialize the packetizer
 ```
-It is important to notice that the UART is configured and initialized before the packetizer is initialized. We provide a callback function to be able to receive packets, and we set our control byte to the symbol `!`. We also initialize the packetizer with a UART configuration on UART channel 1 and then configure the packetizer for use by calling `initialize_packetizer`.
+It is important to notice that the UART is configured and the structure is filled out before the packetizer is initialized. We provide a callback function to be able to receive packets, and we set our control byte to the symbol `!`. We also initialize the packetizer with a UART configuration on UART channel 1 and then configure the packetizer for use by calling `initialize_packetizer`.
 
 ```C
     while (1) {
