@@ -4,14 +4,29 @@ This page contains information describing the example code provided. Examples ca
 ---
 
 ```C
+
+
+/********************************************************
+ *   File Name: ext_int_ex.c
+ *
+ *   Description:
+ *              Main file
+ *
+ *
+ *********************************************************/
+
+/*************************************************************************
+ System Includes
+ ************************************************************************/
 #include "sublibinal.h"
+#include "sublibinal_config.h"
 
-#define PB_CLK 15000000 //15 MHz
-
-//...Configure Device
 
 void interrupt_Callback();
 
+/*************************************************************************
+ Main Function
+ ************************************************************************/
 int main(void) {
     
     Interrupt_Config interrupt_Config = {0}; //Initialize the structure to zero
@@ -29,9 +44,7 @@ int main(void) {
     
     initialize_Interrupt(interrupt_Config); //initialize the interrupt
     
-    //Global interrupt enable. Do this last!
-    INTEnableSystemMultiVectoredInt();
-    asm volatile ("ei"); //reenable interrupts
+    enable_Interrupts();
 
     //Begin the embedded system loop
     while (1) {
@@ -42,7 +55,7 @@ int main(void) {
 }
 
 void interrupt_Callback() {
-    PORTAINV = 1; //toggle bit 0 in PORTA
+    PORTAINV = 1; //toggle bit 1 in PORTA
 }
 ```
 In the provided code example, the structure is first initialized to 0 by calling the line 'Interrupt_Config interrupt_Config = {0};'. This is to ensure that all parameters are specified as 0, or NULL. If this is not completed, the callback function will not be null, and when an interrupt occurs, it could dereference a dangling pointer, breaking program execution. Every member of the configuration structure is fully filled out. The resistor is set to pull-up. That means that we can connect a switch that would tie this pin to ground. When the switch is open, internally the microcontroller will pull the pin high. Then, when the pin is connected to ground, the voltage will be pulled low and a small amount of current will flow through the pull-up resistor. This avoids complications due to floating pin values. In our example, we are also saying that the interrupt will only occur on a rising edge, or when we experience a transition from low voltage to high voltage.
