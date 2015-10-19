@@ -2,13 +2,29 @@
 This page contains information describing the provided ADC example. Code examples can be found within the `examples` folder in the repository.
 
 ```C
+
+/********************************************************
+ *   File Name: adc_ex.c
+ *
+ *   Description:
+ *              Main file
+ *
+ *
+ *********************************************************/
+
+/*************************************************************************
+ System Includes
+ ************************************************************************/
 #include "sublibinal.h"
-#define PB_CLK 15000000 //15 MHz
+#include "sublibinal_config.h"
 
 //forward declarations
 void timer_callback(void);
 void adc_callback(ADC_Node node);
 
+/*************************************************************************
+ Main Function
+ ************************************************************************/
 int main(void) {
 
     //buffers
@@ -20,17 +36,13 @@ int main(void) {
     Timer_Config timer_config = {0};
     ADC_Config adc_config = {0};
     Packetizer_Config packetizer_config = {0};
-
-
-    //peripheral pin select for UART
-    ANSELA = ANSELB = 0;
-    RPB15R = 1; //RPB15 is U1TX
-    TRISBbits.TRISB13 = 1;
-    U1RXR = 0b11; //RPB13 is U1RX
+    
+    //disable interrupts
+    disable_Interrupts();
 
     //setup peripherals
     timer_config.frequency = 10; //Set the timer to operate at 10Hz
-    timer_config.pbclk = PB_CLK; //Specify the speed of the peripheral bus clock
+    timer_config.pbclk = PB_CLK;
     timer_config.which_timer = Timer_1; //Use timer 1
     timer_config.callback = &timer_callback; //Hand a callback function for the ISR functionality
     timer_config.enabled = 1; //Enable the timer
@@ -42,6 +54,7 @@ int main(void) {
     uart_config.tx_buffer_ptr = uart_tx_buffer; //Hand a data pointer to the transmission buffer
     uart_config.tx_buffer_size = sizeof(uart_tx_buffer); //Tell the UART the size of the transmission buffer
     uart_config.tx_en = 1; //Enable transmission
+    uart_config.tx_pin = Pin_RPB15;
     initialize_UART(uart_config); //Initialize the UART module
     
     packetizer_config.callback = NULL; //Specify that there is no callback function for the packetizer
@@ -58,9 +71,8 @@ int main(void) {
     initialize_ADC(adc_config); //Initialize the ADC module
     
     //Global interrupt enable. Do this last!
-    INTEnableSystemMultiVectoredInt();
-    asm volatile ("ei"); //reenable interrupts
-
+    enable_Interrupts();
+    
     while (1) {
         bg_process_ADC(); //This process must be in the embedded loop for processing of completed data
     }
