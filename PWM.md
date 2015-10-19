@@ -1,5 +1,9 @@
 # PWM (Pulse-Width Modulation)
-SUBLIBinal offers a high level implementation of Pulse-Width modulated waves with the PWM external library. Note that the PWM library is not intended for full arbitrary wave form generation, and is designed for easy implementation of duty-cycle controlled motors and lights. The PWM library utilizes a single timer and output compare module to create a pulse width modulated wave on an output pin. Note that the PWM peripheral library is one of the few that does not implement a callback function. This is due to the fact that interrupts are not triggered when the output compare module on the microcontroller is triggered. Timer callback functions may be used for PWM interrupts instead. The documentation for the PWM peripheral library has been split into three sections: enumerations, structure defintions, and available functions. Please select the relevant section of documentation from the list below to be redirected. 
+SUBLIBinal offers a high level implementation of Pulse-Width modulated waves with the PWM external library. Note that the PWM library is not intended for full arbitrary wave form generation, and is designed for easy implementation of duty-cycle controlled motors and lights. The PWM library utilizes a single timer and output compare module to create a pulse width modulated wave on an output pin. Note that the PWM peripheral library is one of the few that does not implement a callback function. This is due to the fact that interrupts are not triggered when the output compare module on the microcontroller is triggered. Timer callback functions may be used for PWM interrupts instead. The documentation for the PWM peripheral library has been split into three sections: enumerations, structure defintions, and available functions. 
+
+__Note__: **It is important to know that only Timer_2 and Timer_3 may be used for PWMs!**
+
+Please select the relevant section of documentation from the list below to be redirected. 
 
 ### PWM Implementation
 * [[Enumerations|PWM-Enumerations]]
