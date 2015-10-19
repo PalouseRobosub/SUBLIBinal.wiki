@@ -2,15 +2,27 @@
 This page describes the SPI example provided in the code examples and will discuss certain sections of the program. Code examples can be found in the `examples` folder within the repository.
 
 ```C
+/********************************************************
+ *   File Name: spi_ex.c
+ *
+ *   Description:
+ *              Main file
+ *
+ *
+ *********************************************************/
+
+/*************************************************************************
+ System Includes
+ ************************************************************************/
 #include "sublibinal.h"
-
-#define PB_CLK 15000000 //15 MHz
-
-//...configure the processor
+#include "sublibinal_config.h"
 
 //forward declarations
 void timer_callback(void);
 
+/*************************************************************************
+ Main Function
+ ************************************************************************/
 int main(void) {
 
     //buffer for uart ISRs
@@ -38,8 +50,7 @@ int main(void) {
     initialize_SPI(spi_config); //Initialize the SPI module
  
     //Global interrupt enable. Do this last!
-    INTEnableSystemMultiVectoredInt();
-    asm volatile ("ei"); //reenable interrupts
+	enable_Interrupts();
 
     while (1) {
         //put background tasks here
