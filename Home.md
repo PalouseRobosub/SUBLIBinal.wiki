@@ -1,5 +1,5 @@
 # Welcome to the SUBLIBinal Wiki!
-The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library. If this is your first time using SUBLIBinal, please see the [[getting started guide|SUBLIBinal-Use]].
+The purpose of this wiki is to provide users of SUBLIBinal an easy to understand guide to using the library. If this is your first time using SUBLIBinal, please see the [[getting started guide|Using-SUBLIBinal]].
 
 ### Table of Contents
 * [[What is SUBLIBinal?| Home#what-is-sublibinal]]
