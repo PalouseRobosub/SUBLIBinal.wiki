@@ -6,10 +6,11 @@ The purpose of this wiki is to provide users of SUBLIBinal an easy to understand
 * [[Supported Peripherals|Home#supported-peripherals]]
 * [[Higher Level Abstractions|Home#higher-level-abstractions]]
 * [[SUBLIBinal Code Examples|Code-Examples]]
-* [[FAQ|SUBLIBinal-FAQ]]
+* [[FAQ|SUBLIBinal-FAQ]]   
 
 
----
+
+---   
 
 ## What is **SUBLIBinal**? 
 SUBLIBinal is an interrupt driven microcontroller library designed for the PIC32MX250F128B. The library was developed by [Palouse Robosub Club](http://robosub.eecs.wsu.edu/) for microcontroller board bring up. The library provides easy to use structures based in the C programming language to quickly and simply implement peripheral features of the microcontroller, while also providing the end user the full functionality of an interrupt driven design.  
