@@ -1,7 +1,7 @@
 # [[SUBLIBinal|Home|]]
 ### [[Getting Started Guide|SUBLIBinal-Use]]
+### [[Important Features|Important-Library-Features]]
 ---
-SUBLIBinal
 * [[Library Use|SUBLIBinal-Use]]
 * [[Library Enumerations|SUBLIBinal-Enumerations]]
 * [[Library Definitions|SUBLIBinal-Definitions|]]  
@@ -10,7 +10,6 @@ SUBLIBinal
 
 ---
 
-### [[Important Features|Important-Library-Features]]
 
 ---
 
