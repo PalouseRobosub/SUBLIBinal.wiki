@@ -10,7 +10,7 @@ This wiki page describes how SUBLIBinal is intended to be used on a basic level.
 ---
 
 ### Basic Implementation
-SUBLIBinal has been developed in a way that is intuitive and easy to use. The basic implementation of the library is to declare a structure for configuration, fill in the structure, and then call an initialization function. It is __crucial__ that you initialize structures to 0 by specifying them '= {0}' on initialization. That way, if you don't use a parameter, the value will be declared as 0. Please refer to our [[structures documentation|Important-Library-Features]] for more information. Configuration structures are typically named XXX_Config and initialization functions are typically named initialize_XXX(), where XXX refers to the module that you are implementing.  Please refer to the [[main page|Home#features]] for a list of available features within SUBLIBinal.
+SUBLIBinal has been developed in a way that is intuitive and easy to use. The basic implementation of the library is to declare a structure for configuration, fill in the structure, and then call an initialization function. It is __crucial__ that you initialize structures to 0 by specifying them '= {0}' on initialization. That way, if you don't use a parameter, the value will be declared as 0. Please refer to our [[structures documentation|Important-Library-Features#structure-declaration]] for more information. Configuration structures are typically named XXX_Config and initialization functions are typically named initialize_XXX(), where XXX refers to the module that you are implementing.  Please refer to the [[main page|Home#features]] for a list of available features within SUBLIBinal.
 A typical example of a timer implementation is shown below.
 
 ```C
