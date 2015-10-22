@@ -1,4 +1,4 @@
-# Using SUBLIBinal
+# Getting Started Guide
 This wiki page will guide you through the process of implementing SUBLIBinal and MPLABX assuming that you have a fresh install of linux (or any other operating system) on your computer.
 
 ### Steps:
@@ -69,9 +69,12 @@ Now, configure the project for SUBLIBinal.
 Now, you may either include the library project file or the binary file in your project. Right click the "library" folder in your project and select "Add Library Project" to add the project file included in the repository or select "Add Library/Object File" to add the object file included in the release. Either of these methods will add SUBLIBinal library functionality to your project.
 
 Your project should now be configured to properly use SUBLIBinal!
-
+Using SUBLIBinal
 _[[top|Using-SUBLIBinal]]_
 
 ---
 
 ### Verify Functionality
+
+### Get started using SUBLIBinal
+Please refer to the [[library usage documentation|SUBLIBinal-Use]]
