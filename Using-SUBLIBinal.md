@@ -69,12 +69,21 @@ Now, configure the project for SUBLIBinal.
 Now, you may either include the library project file or the binary file in your project. Right click the "library" folder in your project and select "Add Library Project" to add the project file included in the repository or select "Add Library/Object File" to add the object file included in the release. Either of these methods will add SUBLIBinal library functionality to your project.
 
 Your project should now be configured to properly use SUBLIBinal!
-Using SUBLIBinal
+
 _[[top|Using-SUBLIBinal]]_
 
 ---
 
 ### Verify Functionality
 
+_[[top|Using-SUBLIBinal]]_
+
+---
+
+
 ### Get started using SUBLIBinal
-Please refer to the [[library usage documentation|SUBLIBinal-Use]]
+Please refer to the [[library usage documentation|SUBLIBinal-Use]] for examples of basic implementation of SUBLIBinal.
+
+_[[top|Using-SUBLIBinal]]_
+
+---
