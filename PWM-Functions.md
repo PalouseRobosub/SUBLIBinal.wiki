@@ -27,13 +27,13 @@ _[[top|PWM-Functions]]_
 ### enable_PWM
 **Definition**
 
-`void enable_PWM(PWM_Config config);`
+`void enable_PWM(PWM_Channel channel);`
 
 **Description**  
 The enable PWM function will simply enable a PWM waveform on the specified PWM channel. No other configuration occurs within this function.
 
 **Parameters**  
-* _config_: this function accepts a single configuration parameter. The only value that must be present within the structure is a PWM_Channel so that the proper channel is enabled.
+* _channel_: this function accepts a single configuration parameter. The only value that must be present within the structure is a PWM_Channel so that the proper channel is enabled.
 
 _[[top|PWM-Functions]]_
 
@@ -42,13 +42,13 @@ _[[top|PWM-Functions]]_
 ### disable_PWM
 **Definition**
 
-`void disable_PWM(PWM_Config config);`
+`void disable_PWM(PWM_Channel channel);`
 
 **Description**  
 This function will disable a PWM waveform on the specified PWM channel. No other configuration occurs within this function.
 
 **Parameters**  
-* _config_: This function accepts a single configuration structure. The only parameter within the structure that must be configured is the PWM channel parameter. This parameter is then used to disable the correct PWM channel.
+* _channel_: This function accepts a single parameter. The channel specified will be used in determining which channel to disable.
 
 _[[top|PWM-Functions]]_
 
