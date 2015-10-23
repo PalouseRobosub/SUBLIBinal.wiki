@@ -1,5 +1,5 @@
 # [[SUBLIBinal|Home|]]
-### [[Getting Started Guide|SUBLIBinal-Use]]
+### [[Getting Started Guide|Using-SUBLIBinal]]
 ---
 ### [[Important Features|Important-Library-Features]]
 ---
