@@ -17,7 +17,7 @@ This page outlines the functions provided in the external interrupt peripheral l
 This function initializes an interrupt with the supplied configuration. Resistor configuration and tristate variables are contained within this function and do not need to be implemented externally.
 
 **Parameters**:
-* _config_: this parameter is a completely filled out `Interrupt_Config` structure. All parameters should be initialized to some known value to ensure desired interrupt functionality is achieved.
+* [[Interrupt_Config|Ext-Int-Structures#interrupt-config]] _config_: this parameter is a completely filled out [[Interrupt_Config|Ext-Int-Structures#interrupt-config]] structure. All parameters should be initialized to some known value to ensure desired interrupt functionality is achieved.
 
 _[[top|Ext-Int-Functions]]_
 
@@ -33,7 +33,7 @@ This function simply disables the interrupt specified in the interrupt parameter
 
 
 **Parameters**:
-* _extInt_: this parameter specifies which interrupt should be disabled.
+* [[Interrupt|Ext-Int-Enumerations#interrupt]] _extInt_: this parameter specifies which [[Interrupt|Ext-Int-Enumerations#interrupt]] should be disabled.
 
 _[[top|Ext-Int-Functions]]_
 
@@ -48,7 +48,7 @@ _[[top|Ext-Int-Functions]]_
 This function simply enables the interrupt specified in the interrupt parameter.
 
 **Parameters**:  
-* _extInt_: this parameter specifies which interrupt should be enabled.
+* [[Interrupt|Ext-Int-Enumerations#interrupt]] _extInt_: this parameter specifies which [[Interrupt|Ext-Int-Enumerations#interrupt]] should be enabled.
 
 _[[top|Ext-Int-Functions]]_
 
