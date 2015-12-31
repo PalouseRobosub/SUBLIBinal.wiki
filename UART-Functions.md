@@ -38,7 +38,10 @@ This function will transmit information on the UART channel specified. The data 
 * _data_size_: This parameter specifies the number of bytes that should be transmitted. Transmission will begin from the data pointed to by `data_ptr` and continue sequentially until `data_size` bytes have been copied into the transmission buffer.
 
 **Return**  
-This function returns an `ERROR` enumeration specifying whether a transmission was successful. This function will only return an error code if it failed to copy all of the data into the UART transmission buffer.
+
+This function will return an error code based upon success status:
+* `ERR_INVALID_SEND`: This will occur if the specified UART_Channel is not UART_CH_1 or UART_CH_2. These are the only available UART channels.
+* `ERR_QUEUE_FULL`: This will occur if the UART buffer is full. This indicates that the message was not properly sent.
 
 _[[top|UART-Functions]]_
 
@@ -57,7 +60,9 @@ This function will attempt to read data from the received UART channel.
 * _data_size_: This parameter specifies how many bytes should be read from the UART buffer. If there are less than `data_size` bytes available in the UART receive buffer, the function will not read any pieces of information.
 
 **Return**  
-This function will return an error code associated with the respective read status from the UART receive queue. This function will attempt to read `data_size` bytes into the memory location specified by `data_ptr`. the function will return an error if there are not `data_size` bytes located within the UART receive buffer.
+This function will return an error based upon its completion status:
+* `ERR_INVALID_CHANNEL`: This error code will be returned if UART_CH_1 or UART_CH_2 is not specified properly. These are the only available UART channels.
+* `ERR_QUEUE_INVALID_READ`: This error is returned if there was not enough information available on the UART channel. That is, there was less data available than there was data requested.
 
 _[[top|UART-Functions]]_
 
