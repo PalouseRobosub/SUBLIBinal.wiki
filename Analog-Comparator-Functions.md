@@ -91,7 +91,6 @@ This function will attempt to reconfigure the internal voltage reference for use
 **Return**
 
 This function will return an error code associated with it's success
-
- *`ERR_INVALID_VREF`: This will be returned if the function fails to generate a reference. This is only returned if the provided reference is outside of the absolute bounds of the function input parameters.
+* `ERR_INVALID_VREF`: This will be returned if the function fails to generate a reference. This is only returned if the provided reference is outside of the absolute bounds of the function input parameters.
 
 _[[top|Analog-Comparator-Functions]]_
