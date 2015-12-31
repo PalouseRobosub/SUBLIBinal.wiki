@@ -23,6 +23,7 @@
 * [[Enumerations|Analog-Comparator-Enumerations]]
 * [[Structures|Analog-Comparator-Structures]]
 * [[Functions|Analog-Comparator-Functions]]
+* [[Pins|Analog-Comparator-Pins]]
 
 ---
 
