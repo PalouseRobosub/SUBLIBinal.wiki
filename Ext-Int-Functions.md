@@ -24,6 +24,7 @@ This function initializes an interrupt with the supplied configuration. Resistor
 This function will return an error code associated with its success:
 * `ERR_INVALID_ENUM`: This will be returned if the enumeration was not a valid enumeration for an external interrupt.
 * `ERR_INVALID_PIN`: This will be returned if the specified pin is not available for the specified interrupt.
+* `ERR_INVALID_POLARITY`: This will be returned if the polarity is specified as rising_or_falling. External interrupts only support single edge triggers.
 
 _[[top|Ext-Int-Functions]]_
 
