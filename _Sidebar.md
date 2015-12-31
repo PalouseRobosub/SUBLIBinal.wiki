@@ -20,9 +20,9 @@
 ---
 
 ###[[Comparator|Analog-Comparator]]
-* [[Enumerations|Comparator-Enumerations]]
-* [[Structures|Comparator-Structures]]
-* [[Functions|Comparator-Functions]]
+* [[Enumerations|Analog-Comparator-Enumerations]]
+* [[Structures|Analog-Comparator-Structures]]
+* [[Functions|Analog-Comparator-Functions]]
 
 ---
 
