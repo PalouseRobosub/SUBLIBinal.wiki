@@ -68,6 +68,11 @@ Now, configure the project for SUBLIBinal.
 
 Now, you may either include the library project file or the binary file in your project. Right click the "library" folder in your project and select "Add Library Project" to add the project file included in the repository or select "Add Library/Object File" to add the object file included in the release. Either of these methods will add SUBLIBinal library functionality to your project.
 
+Next, you will need to include one or two headers. The basic foundations of SUBLIBinal are provided within the header "sublibinal.h". By including this file, you can gain all of the functionality of SUBLIBinal. Optionally, you can include the headers of the modules that you would like to use to save on microcontroller space.
+
+Additionally, SUBLIBinal offers a configuration header. This header configures the microcontroller from the factory to have programming pins specified using PGC1 and PGD1. It also configures the peripheral bus clock within the microcontroller to run at 15MHz. Within this header, there is also a the line `#define PBLK 15000000`, which allows you to easily apply the PB_CLK definition to a number of the modules that require it for configuration. To include this configuration within your source code, include the "sublibinal_config.h" file.
+
+
 Your project should now be configured to properly use SUBLIBinal!
 
 _[[top|Using-SUBLIBinal]]_
