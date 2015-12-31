@@ -73,7 +73,7 @@ This function updates the period of a timer. This function will only touch the p
 
 **Parameters**:  
 * [[Timer_Type|Timer-Structures#timer_type]] _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
-* _period_:  The `period` parameter should be an integer that you would like the timer period to be set to.
+* int _period_:  The `period` parameter should be an integer that you would like the timer period to be set to.
 
 **Return**:   
 * `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter 'which_timer' is not a valid timer enumeration.
@@ -85,15 +85,15 @@ _[[top|Timer-Functions]]_
   ---
 ### update_frequency_Timer
 **Prototype**  
-`Error update_frequency_Timer(Timer_Type which_timer, int pbclk, float frequency);`  
+`Error update_frequency_Timer(Timer_Type which_timer, uint pbclk, float frequency);`  
 
 **Description**:  
 This function will manually update the frequency of the supplied timer. Both the divider and the period of the timer will be changed. The calculation that `update_frequency_Timer` completes to determine divider and period is identical to that used by the `initialize_Timer` function, and behavior will be identical. The TIMER value will also be reset to 0 to avoid issues associated with timer overflow.
 
 **Parameters**:
 * [[Timer_Type|Timer-Structures#timer_type]] _which_timer_:  This is a 'Timer_Type' enumeration specifying which timer to use.
-* _pbclk_: This specifies the peripheral bus clock that the timer is using. Supply the peripheral bus clock supplied in the timer configuration structure.
-* _frequency_:  The `frequency` parameter is a value that the specified timer should be set to interrupt at. 
+* uint _pbclk_: This specifies the peripheral bus clock that the timer is using. Supply the peripheral bus clock supplied in the timer configuration structure.
+* float _frequency_:  The `frequency` parameter is a value that the specified timer should be set to interrupt at. 
 
 **Return**:   
 * `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `which_timer` is not a valid timer enumeration.
@@ -117,7 +117,7 @@ The `update_divider_Timer` function will simply update the timer divider associa
 
 **Return**:   
 * `ERR_INVALID_ENUM`: This error code will be thrown if the enumeration of the parameter `which_timer` is not a valid timer enumeration.
-* 'ERR_INVALID_DIVIDER': Returned if a divider is specified for `Timer_1` that `Timer_1` can not achieve. `Timer_1` may only accept dividers of `Div_1`, `Div_8`, `Div_64`, or `Div_256`. Any other divider will cause an error. 
+* `ERR_INVALID_DIVIDER`: Returned if a divider is specified for `Timer_1` that `Timer_1` can not achieve. `Timer_1` may only accept dividers of `Div_1`, `Div_8`, `Div_64`, or `Div_256`. Any other divider will cause an error. 
 * `ERR_NO_ERR`: The function completed successfully
 
 _[[top|Timer-Functions]]_
