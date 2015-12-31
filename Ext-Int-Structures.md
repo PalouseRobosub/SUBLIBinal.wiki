@@ -22,7 +22,7 @@ This page contains information about the internal structures used for external i
 The `Interrupt_Config` structure is used for interrupt initialization and updating.
 
 **Parameters**
-* [[Interrupt|Ext-Int-Enumerations#interrupt]] _extInt_: `extInt` specifies which interrupt should be modified.
+* [[Interrupt|Ext-Int-Enumerations#interrupt]] _extInt_: `extInt` specifies which interrupt should be modified. Take note that for Interrupt_0, the pin may **not** be reconfigured. Interrupt_0 will always use Pin B7.
 * [[Pin|SUBLIBinal-Enumerations#pin]] _pin_: `pin` specifies which pin should be used as the interrupt trigger. To see available pins, please refer to the [[pin documentation|External-Interrupt-Pins]].
 * [[Polarity|Ext-Int-Enumerations#polarity]] _polarity_: this specifies what type of edge an interrupt should be triggered on.
 * [[boolean|SUBLIBinal-Enumerations#boolean]] _enable_: this defines whether an interrupt is enabled on initialization or not.
