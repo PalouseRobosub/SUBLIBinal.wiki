@@ -40,7 +40,7 @@ _[[top|PWM-Functions]]_
 The enable PWM function will simply enable a PWM waveform on the specified PWM channel. No other configuration occurs within this function.
 
 **Parameters**  
-* [[PWM_Channel#PWM-Enumerations#pwm_channel]] _channel_: this function accepts a single configuration parameter. The only value that must be present within the structure is a PWM_Channel so that the proper channel is enabled.
+* [[PWM_Channel|PWM-Enumerations#pwm_channel]] _channel_: this function accepts a single configuration parameter. The only value that must be present within the structure is a PWM_Channel so that the proper channel is enabled.
 
 _[[top|PWM-Functions]]_
 
@@ -55,7 +55,7 @@ _[[top|PWM-Functions]]_
 This function will disable a PWM waveform on the specified PWM channel. No other configuration occurs within this function.
 
 **Parameters**  
-* [[PWM_Channel#PWM-Enumerations#pwm_channel]] _channel_: This function accepts a single parameter. The channel specified will be used in determining which channel to disable.
+* [[PWM_Channel|PWM-Enumerations#pwm_channel]] _channel_: This function accepts a single parameter. The channel specified will be used in determining which channel to disable.
 
 _[[top|PWM-Functions]]_
 
@@ -70,8 +70,8 @@ _[[top|PWM-Functions]]_
 This function will change the duty cycle of the specified PWM channel in the configuration structure. This function does not interrupt PWM operation and will update the PWM duty cycle on the next available cycle.
 
 **Parameters**
-* [[PWM_Channel#PWM-Enumerations#pwm_channel]] _channel_: This parameter specifies which channel should be updated.
-* [[Timer_Type#Timer-Enumerations#timer_type]] _timer_: This parameter specifies which timer the PWM should be sourced from.
+* [[PWM_Channel|PWM-Enumerations#pwm_channel]] _channel_: This parameter specifies which channel should be updated.
+* [[Timer_Type|Timer-Enumerations#timer_type]] _timer_: This parameter specifies which timer the PWM should be sourced from.
 * float _dutyCycle_: This parameter should be the new duty cycle desired on the associated PWM channel.
 
 **Return**
