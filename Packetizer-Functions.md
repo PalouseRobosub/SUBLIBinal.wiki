@@ -31,8 +31,8 @@ This function will transmit a packet of information along the specified data cha
 
 **Parameters**  
 * [[Data_Channel|Packetizer-Structures#data_channel]] _which_channel_: This parameter specifies which channel will be used for the transmission.
-* uint8 *_data_: This parameter is a pointer to a data buffer that contains the information that must be transmitted along in the packet. 
-* uint8 _data_size_: This parameter specifies how many data bytes should be transmitted within the packet and will be used to copy `data_size` elements from the data pointed to by `data`.
+* [[uint8|SUBLIBinal-Definitions#uint8]] *_data_: This parameter is a pointer to a data buffer that contains the information that must be transmitted along in the packet. 
+* [[uint8|SUBLIBinal-Definitions#uint8]] _data_size_: This parameter specifies how many data bytes should be transmitted within the packet and will be used to copy `data_size` elements from the data pointed to by `data`.
 
 _[[top|Packetizer-Functions]]_
 
