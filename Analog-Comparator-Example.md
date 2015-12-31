@@ -23,7 +23,7 @@ int main()
 	initialize_Comparator(comparatorConfig);			//Initialize the comparator
 
 	TRISB &= ~(1<<13); 									//Enable output on RPB13
-	PORTB &= ~(1<<13);									//Initialize output to 0
+	LATB &= ~(1<<13);									//Initialize output to 0
 
 	enable_Interrupts();								//Global interrupt enable
 
@@ -32,7 +32,7 @@ int main()
 
 void comparator_callback()
 {
-	PORTBINV |= 1<<13;									//Toggle the status of Pin RPB13
+	LATBINV |= 1<<13;									//Toggle the status of Pin RPB13
 }
 ```
 In this example, comparator 1 is set up to take input on Pin B2. The internal voltage is then configured to use 0.5V, and the comparator is set up to notice falling edges. That is, the comparator registers when the comparison on RB2 falls below the internal reference.
