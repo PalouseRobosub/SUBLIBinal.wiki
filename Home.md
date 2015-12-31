@@ -24,6 +24,7 @@ _[[top|Home]]_
 This list displays all the available peripheral features that SUBLIBinal supports.
 
 * [[ADC|Analog-to-Digital-Converter]]
+* [[Analog Comparator|Analog-Comparator]]
 * [[External Interrupts|External-Interrupts]]
 * [[I2C|I2C]]
 * [[SPI|SPI]]
