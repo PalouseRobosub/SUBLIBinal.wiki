@@ -5,8 +5,6 @@
 * [[Will additional functionality be implemented in the future?|Home#will-additional-functionality-be-implemented-in-the-future]]
 * [[I'm interested in how SUBLIBinal functions on a lower level|Home#im-interested-in-how-sublibinal-functions-on-a-lower-level]]
 
-_[[top|SUBLIBinal-FAQ]]_
-
 ---
 
 
