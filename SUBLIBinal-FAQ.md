@@ -32,7 +32,7 @@ _[[top|SUBLIBinal-FAQ]]_
 ## How can I utilize SUBLIBinal?
 To use SUBLIBinal, you should clone the repository onto your local computer. SUBLIBinal relies on Microchips MPLABX development environment for configuration of microcontroller settings and project files. As such, it is simplest to implement the library functionality with MPLABX. However, because SUBLIBinal is programmed in C, you can easily utilize the source code files in command-line compilation. To use the SUBLIBinal library, simply include the header files and the project within your own MPLABX project!
 
-_Please see our [[Getting Started Guide|Getting-Started]]._
+_Please see our [[Getting Started Guide|Using-SUBLIBinal]]._
 
 _[[top|SUBLIBinal-FAQ]]_
 
@@ -48,7 +48,7 @@ _[[top|SUBLIBinal-FAQ]]_
 
 
 ## Will additional functionality be implemented in the future?
-SUBLIBinal is currently under very active development. We try to keep it up to date as we develop it. Currently, two of the active developers are students at Washington State University, and as such updates tend to be sporadic. Current plans for the future of the library will include implementation of most peripherals on the microcontroller. We also plan to implement many of the lower level peripherals into higher level abstractions for simple implementation of features such as touch sensitivity.
+SUBLIBinal is currently under very active development. We try to keep it up to date as we develop it. Currently, two of the developers are students at Washington State University, and as such updates tend to be sporadic. Current plans for the future of the library will include implementation of most peripherals on the microcontroller. We also plan to implement many of the lower level peripherals into higher level abstractions for simple implementation of features such as touch sensitivity.
 
 _[[top|SUBLIBinal-FAQ]]_
 
