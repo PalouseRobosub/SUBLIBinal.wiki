@@ -89,6 +89,7 @@ This function will attempt to reconfigure the internal voltage reference for use
 * float _voltage_reference_: This parameter is a value (in Volts) that the reference should be adjusted to. The function can generate voltages between 0% - 75% of Vdd (3.3V) allowing for a range from 0V - 2.475V.
 
 **Return**
+
 This function will return an error code associated with it's success
  *`ERR_INVALID_VREF`: This will be returned if the function fails to generate a reference. This is only returned if the provided reference is outside of the absolute bounds of the function input parameters.
 
