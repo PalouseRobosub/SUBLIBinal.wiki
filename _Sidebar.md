@@ -19,6 +19,13 @@
 
 ---
 
+###[[Comparator|Analog-Comparator]]
+* [[Enumerations|Comparator-Enumerations]]
+* [[Structures|Comparator-Structures]]
+* [[Functions|Comparator-Functions]]
+
+---
+
 ### [[External Interrupts|External-Interrupts]]
 * [[Enumerations|Ext-Int-Enumerations]]
 * [[Structures|Ext-Int-Structures]]
