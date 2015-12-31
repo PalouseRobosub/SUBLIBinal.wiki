@@ -30,9 +30,9 @@ _[[top|SUBLIBinal-FAQ]]_
 
 
 ## How can I utilize SUBLIBinal?
-To use SUBLIBinal, you should clone the repository onto your local computer. SUBLIBinal relies on Microchips MPLABX development environment for configuration of microcontroller settings and project files. As such, it is simplest to implement the library functionality with MPLABX. However, because SUBLIBinal is programmed in C, you can easily utilize the source code files in command-line compilation. To use the SUBLIBinal library, simply include the 
+To use SUBLIBinal, you should clone the repository onto your local computer. SUBLIBinal relies on Microchips MPLABX development environment for configuration of microcontroller settings and project files. As such, it is simplest to implement the library functionality with MPLABX. However, because SUBLIBinal is programmed in C, you can easily utilize the source code files in command-line compilation. To use the SUBLIBinal library, simply include the header files and the project within your own MPLABX project!
 
-_Note: A step-by-step tutorial on how to implement the library will be included in the future!_
+_Please see our [[Getting Started Guide|Getting-Started]]._
 
 _[[top|SUBLIBinal-FAQ]]_
 
