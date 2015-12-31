@@ -15,6 +15,9 @@ typedef enum {
     ERR_TIMER_FREQ_UNATTAINABLE,
     ERR_INVALID_DIVIDER,
     ERR_INVALID_PERIOD,
+    ERR_INVALID_PIN,
+    ERR_INVALID_VREF
+    ERR_INVALID_POLARITY,
     ERR_INVALID_SEND, 
     ERR_QUEUE_FULL, 
     ERR_QUEUE_INVALID_READ, 
@@ -59,6 +62,7 @@ To see which pins are available for functions, please select the desired periphe
 * [[External Interrupts|External-Interrupt-Pins]]
 * [[UART|UART-Pins]]
 * [[PWM|PWM-Pins]]
+* [[Comparator|Analog-Comparator-Pins]]
 
 _[[top|SUBLIBinal-Enumerations]]_
 
