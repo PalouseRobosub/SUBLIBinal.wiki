@@ -18,7 +18,7 @@ This page contains information describing the use of functions relating to the A
 The `initialize_ADC` function is used for configuring and initializing an ADC. This function will configure analog pins specified in the config structure and will set the ADC to sample for 15 cycles utilizing the ADC clock. Results will be returned as 16-bit unsigned integers.
 
 **Parameters**  
-*[[ADC_Config|DC-Structures#adc_config]] _config_: This parameter is a completely filled out `ADC_Config` structure. Please note, the callback function is NOT necessary for the ADC to properly operate. Callback functions for handling data once it has been processed should be placed in the ADC_Node for use in the background process. Please refer to [[ADC Design documentation|ADC-Design]] for more information.
+* [[ADC_Config|ADC-Structures#adc_config]] _config_: This parameter is a completely filled out `ADC_Config` structure. Please note, the callback function is NOT necessary for the ADC to properly operate. Callback functions for handling data once it has been processed should be placed in the ADC_Node for use in the background process. Please refer to [[ADC Design documentation|ADC-Design]] for more information.
 
 **Return Value**  
 This function returns a pointer to an `ADC_Data` structure. This structure is described in the [[ADC Structures documentation|ADC-Structures#adc_data]]. This is meant to hand a pointer to the structure for querying ADC status. This structure should not be modified by the user. It is acceptable to not maintain a pointer to the structure in your main program. If you do not keep the pointer returned by this function, the ADC will still function normally.
