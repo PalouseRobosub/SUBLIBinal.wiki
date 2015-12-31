@@ -83,6 +83,7 @@
 ---
 ### [[Code Examples|Code-Examples]]
 * [[ADC|ADC-Example]]
+* [[Comparator|Analog-Comparator-Example]]
 * [[External Interrupt|Ext-Int-Example]]
 * [[I2C|I2C-Example]]
 * [[Packetizer|Packetizer-Example]]
