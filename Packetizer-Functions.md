@@ -35,6 +35,7 @@ This function will transmit a packet of information along the specified data cha
 * [[uint8|SUBLIBinal-Definitions#uint8]] _data_size_: This parameter specifies how many data bytes should be transmitted within the packet and will be used to copy `data_size` elements from the data pointed to by `data`.
 
 **Return**
+
 This function will return the following errors:
 * `ERR_QUEUE_FULL`: This error will be returned if the Packetizer could not fully enqueue the data into the buffer to be transmitted. This means the packet has been malformed, and sync will be lost.
 
