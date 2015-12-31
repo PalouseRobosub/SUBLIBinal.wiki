@@ -36,7 +36,7 @@ int main(void) {
     
     interrupt_Config.callback = &interrupt_Callback; //set the callback function that executes when the interrupt triggers
     interrupt_Config.enable = TRUE; //We will enable the external interrupt
-    interrupt_Config.extInt = INT1; //We will use External Interrupt 1
+    interrupt_Config.extInt = Interrupt_1; //We will use External Interrupt 1
     interrupt_Config.pin = Pin_RPB14; //Set our external interrupt pin to be RB14
     interrupt_Config.resistor = pullup; //set an internal pullup resistor
     interrupt_Config.polarity = rising; //set the interrupt to trigger when the input toggles from low to high, 
@@ -55,7 +55,7 @@ int main(void) {
 }
 
 void interrupt_Callback() {
-    PORTAINV = 1; //toggle bit 1 in PORTA
+    LATAINV = 1; //toggle bit 1 in PORTA
 }
 ```
 In the provided code example, the structure is first initialized to 0 by calling the line 'Interrupt_Config interrupt_Config = {0};'. This is to ensure that all parameters are specified as 0, or NULL. If this is not completed, the callback function will not be null, and when an interrupt occurs, it could dereference a dangling pointer, breaking program execution. Every member of the configuration structure is fully filled out. The resistor is set to pull-up. That means that we can connect a switch that would tie this pin to ground. When the switch is open, internally the microcontroller will pull the pin high. Then, when the pin is connected to ground, the voltage will be pulled low and a small amount of current will flow through the pull-up resistor. This avoids complications due to floating pin values. In our example, we are also saying that the interrupt will only occur on a rising edge, or when we experience a transition from low voltage to high voltage.
