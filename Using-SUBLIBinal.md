@@ -16,7 +16,7 @@ The first thing you must to is install MPLABX development environment. MPLABX is
 
 Install MPLABX from [here](http://www.microchip.com/pagehandler/en-us/family/mplabx/home.html).
 
-It is also necessary to install the [XC32 Compiler v1.40](http://www.microchip.com/pagehandler/en-us/devtools/mplabxc/home.html).
+It is also necessary to install the [XC32 Compiler](http://www.microchip.com/pagehandler/en-us/devtools/mplabxc/home.html).
 
 _[[top|Using-SUBLIBinal]]_
 
@@ -24,11 +24,7 @@ _[[top|Using-SUBLIBinal]]_
 
 ### Download the Source Code
 SUBLIBinal source code and library object file can be easily downloaded through GitHub releases! Simply 
-download the [release](https://github.com/PalouseRobosub/SUBLIBinal/releases) by downloading the object file and the source code. Place the source code and the object file into an easy to access directory, as you will include this directory in your MPLABX projects. 
-
-Instead of the library object file, feel free to include the library project folder included in the proj/ folder of the repository. This project file should be included in the "library" folder within your MPLABX project.
-
-Alternatively, you can simply use the source code to create your own project within MPLABX. Simply download the source code and create a new library project in MPLABX. Include all source and header files and build the library project. Then, in all subsequent projects that use the library, include your library project in the "library" folder. This replaces the need for an object file.
+download the [release](https://github.com/PalouseRobosub/SUBLIBinal/releases) by downloading the source code. Place the source code and the project file into an easy to access directory, as you will include this directory in your MPLABX projects. 
 
 _[[top|Using-SUBLIBinal]]_
 
@@ -38,11 +34,11 @@ _[[top|Using-SUBLIBinal]]_
 Clone the SUBLIBinal repository onto a directory in your computer using any git tool of your choice. The repository contains project files for MPLABX to use as configuration.
 On windows, [Git Extensions](http://sourceforge.net/projects/gitextensions/) can be a great tool for working with git repositories.
 
-On linux, navigate to your desired directory in the command line and type the command (git must be installed)
+On Linux, navigate to your desired directory in the command line and type the command (git must be installed)
 ```
 git clone git@github.com:PalouseRobosub/SUBLIBinal.git
 ```
-This will create a repository of the code on your own local machine so that you may build your own library project. Please refer to [[downloading the source code|Using-SUBLIBinal#download-the-source-code]] for information about how to create a library project.
+This will create a repository of the code on your own local machine. The MPLABX project is available within the `proj/` sub-folder.
 
 _[[top|Using-SUBLIBinal]]_
 
