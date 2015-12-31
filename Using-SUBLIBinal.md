@@ -76,6 +76,8 @@ _[[top|Using-SUBLIBinal]]_
 
 ### Verify Functionality
 
+To verify the project configuration, copy one of the examples into a new source file within the project. The code should be 100% able to compile. Try loading on to a microcontroller and observe the pin toggling. Use a simpler example, such as a timer or external interrupt, to ensure the project is configured properly.
+
 _[[top|Using-SUBLIBinal]]_
 
 ---
