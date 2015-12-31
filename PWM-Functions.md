@@ -12,13 +12,20 @@ This page describes the functions available within the PWM peripheral library of
 ### initialize_PWM
 **Definition**
 
-`void initialize_PWM(PWM_Config config);`
+`Error initialize_PWM(PWM_Config config);`
 
 **Description**  
 The initialize PWM function is used for the initialization of a PWM on a pin. The function will configure the specified pin and set it as an output. Please note, if an invalid pin is entered, a valid pin will be defaulted to. This can cause unexpected results if an invalid pin is entered.
 
 **Parameters**  
 * _config_: the `config` parameter should be a completely filled in configuration structure for the PWM module.
+
+**Return**
+
+This function will return the following error codes based upon success status:
+* `ERR_INVALID_ENUM`: This error code will be returned if the configuration does not specify timer_2 or timer_3. Only these two timers may be used for configuration.
+* `ERR_INVALID_PIN`: This error will be returned if an invalid pin for the pwm channel specified is selected.
+
 
 _[[top|PWM-Functions]]_
 
@@ -57,7 +64,7 @@ _[[top|PWM-Functions]]_
 ### update_PWM
 **Definition**
 
-`void update_PWM(PWM_Config config, float dutyCycle);`
+`Error update_PWM(PWM_Config config, float dutyCycle);`
 
 **Description**  
 This function will change the duty cycle of the specified PWM channel in the configuration structure. This function does not interrupt PWM operation and will update the PWM duty cycle on the next available cycle.
@@ -65,5 +72,11 @@ This function will change the duty cycle of the specified PWM channel in the con
 **Parameters**
 * _config_: This parameter is a configuration structure for the PWM module. The only parameter that must be present is the channel of the PWM so that the proper channel is updated.
 * _dutyCycle_: This parameter should be the new duty cycle desired on the associated PWM channel.
+
+**Return**
+
+This function will return the following error codes based upon success status:
+* `ERR_INVALID_ENUM`: This error code will be returned if the configuration does not specify timer_2 or timer_3. Only these two timers may be used for configuration.
+* `ERR_INVALID_PIN`: This error will be returned if an invalid pin for the pwm channel specified is selected.
 
 _[[top|PWM-Functions]]_
