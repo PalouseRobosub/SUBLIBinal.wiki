@@ -131,4 +131,4 @@ void timer_callback(void)
 
 }
 ```
-In the timer callback function, we construct an array of information to send over the UART. We then call the send_UART function to transmit all pieces of data. It is worth noting that the data array may leave scope and the UART will still successfully transmit the information.
+In the timer callback function, we construct an array of information to send over the UART. We then call the send_UART function to transmit all pieces of data. It is worth noting that the data array may leave scope and the UART will still successfully transmit the information because the data is copied to an internal buffer in the send_UART function.
