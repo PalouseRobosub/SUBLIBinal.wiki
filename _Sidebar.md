@@ -41,6 +41,7 @@
 * [[Enumerations|I2C-Enumerations]]
 * [[Structures|I2C-Structures]]
 * [[Functions|I2C-Functions]]
+* [[Pins|I2C-Pins]]
 
 ---
 
