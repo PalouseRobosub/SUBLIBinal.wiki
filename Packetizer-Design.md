@@ -3,7 +3,7 @@ This page contains information about the higher level design of the packetizer. 
 
 ### Design
 * [[Packet Format|Packetizer-Design#packet-format]]
-* [[Background Process|Packetizer-Design#packet-format]]
+* [[Background Process|Packetizer-Design#background-process]]
 
 ---
 
