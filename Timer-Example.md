@@ -28,7 +28,7 @@ int main(void) {
     //structures for configuring peripherals
     Timer_Config timer_config = {0};
     
-    //Configure our output pin, PB3
+    //Configure our output pin, RB3
     ANSELBbits.ANSB3 = 0; //digital pin
     TRISBbits.TRISB3 = 0; //output
 
@@ -64,6 +64,6 @@ The next portion of code fills out the configuration for the structure.
 - The frequency is set to 1000, which means the timer interrupt will occur 1 time per second, or 1 Hz. 
 - A [[callback|Important-Library-Features#the-callback-function]] function is supplied for the `timer_callback()` function. That means every time an interrupt occurs, this function will be executed.  
 
-The end result of this program is the toggling of pin RB0 1 time per second.
+The end result of this program is the toggling of pin RB3 1 time per second.
 
 _[[top|Timer-Example]]_
