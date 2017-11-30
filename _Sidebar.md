@@ -11,7 +11,7 @@
 
 ---
 
-###[[Analog-Digital Converter|Analog-to-Digital-Converter]]
+### [[Analog-Digital Converter|Analog-to-Digital-Converter]]
 * [[Design|ADC-Design]]
 * [[Enumerations|ADC-Enumerations]]
 * [[Structures|ADC-Structures]]
@@ -19,7 +19,7 @@
 
 ---
 
-###[[Comparator|Analog-Comparator]]
+### [[Comparator|Analog-Comparator]]
 * [[Enumerations|Analog-Comparator-Enumerations]]
 * [[Structures|Analog-Comparator-Structures]]
 * [[Functions|Analog-Comparator-Functions]]
@@ -36,7 +36,7 @@
 ---
 
 
-###[[I2C (Two-Wire Interface)|I2C]]
+### [[I2C (Two-Wire Interface)|I2C]]
 * [[Design|I2C-Design]]
 * [[Enumerations|I2C-Enumerations]]
 * [[Structures|I2C-Structures]]
@@ -45,7 +45,7 @@
 
 ---
 
-###[[Packetizer|Packetizer]]
+### [[Packetizer|Packetizer]]
 * [[Design|Packetizer-Design]]
 * [[Enumerations|Packetizer-Enumerations]]
 * [[Structures|Packetizer-Structures]]
@@ -53,7 +53,7 @@
 
 ---
 
-###[[PWM|PWM]]
+### [[PWM|PWM]]
 * [[Enumerations|PWM-Enumerations]]
 * [[Structures|PWM-Structures]]
 * [[Functions|PWM-Functions]]
@@ -61,7 +61,7 @@
 
 ---
 
-###[[SPI (Serial Peripheral Interface)|SPI]]
+### [[SPI (Serial Peripheral Interface)|SPI]]
 * [[Enumerations|SPI-Enumerations]]
 * [[Structures|SPI-Structures]]
 * [[Functions|SPI-Functions]]
@@ -75,7 +75,7 @@
 
 ---
 
-###[[UART|UART]]
+### [[UART|UART]]
 * [[Enumerations|UART-Enumerations]]
 * [[Structures|UART-Structures]]
 * [[Functions|UART-Functions]]
